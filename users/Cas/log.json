@@ -1,5 +1,45 @@
 [
   {
+    "id": 1795988431078,
+    "user": "Cas",
+    "date": "2026-11-27",
+    "type": "Push",
+    "exercises": [
+      {
+        "name": "spanish squat",
+        "loading": "3x45s@0kg",
+        "rpe": "RPE7"
+      },
+      {
+        "name": "strict press",
+        "loading": "3x10@55kg",
+        "rpe": "RPE7"
+      },
+      {
+        "name": "lateral raise",
+        "loading": "3x12@14.5kg",
+        "rpe": "RPE7"
+      },
+      {
+        "name": "standing cable triceps extensions",
+        "loading": "3x12@31.5kg",
+        "rpe": "RPE7.5"
+      }
+    ],
+    "energy": "average",
+    "sleep": "average",
+    "recovery": "normal",
+    "kps": {
+      "morning": null,
+      "post": null
+    },
+    "notes": "",
+    "program": {
+      "id": 1792769196387,
+      "slot": "w2s3"
+    }
+  },
+  {
     "id": 1795798271982,
     "user": "Cas",
     "date": "2026-11-26",
