@@ -42,6 +42,71 @@
     "notes": ""
   },
   {
+    "id": 1796038760223,
+    "user": "Cas",
+    "date": "2026-11-27",
+    "type": "Pull",
+    "exercises": [
+      {
+        "name": "spanish squat",
+        "loading": "3x45s@0kg",
+        "rpe": "RPE7"
+      },
+      {
+        "name": "tibialis band curls",
+        "loading": "3x25@0kg",
+        "rpe": "RPE5"
+      },
+      {
+        "name": "seated machine rows",
+        "loading": "3x12@48kg",
+        "rpe": "RPE7"
+      },
+      {
+        "name": "lat pull downs",
+        "loading": "3x10@92.5kg",
+        "rpe": "RPE7"
+      },
+      {
+        "name": "bicep curls",
+        "loading": "3x10@16kg",
+        "rpe": "RPE7"
+      },
+      {
+        "name": "terminal knee extensions",
+        "loading": "3x25@5kg",
+        "rpe": "RPE6"
+      },
+      {
+        "name": "standing calf raises",
+        "loading": "3x12@105kg",
+        "rpe": "RPE7"
+      },
+      {
+        "name": "nordic hamstring falls",
+        "loading": "3x6@0kg",
+        "rpe": "RPE7"
+      },
+      {
+        "name": "back extensions",
+        "loading": "3x10@50kg",
+        "rpe": "RPE7"
+      }
+    ],
+    "energy": "",
+    "sleep": "",
+    "recovery": "",
+    "kps": {
+      "morning": null,
+      "post": null
+    },
+    "notes": "",
+    "program": {
+      "id": 1792769196387,
+      "slot": "w2s4"
+    }
+  },
+  {
     "id": 1795988431078,
     "user": "Cas",
     "date": "2026-11-27",
