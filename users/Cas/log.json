@@ -1,5 +1,55 @@
 [
   {
+    "id": 1796301538353,
+    "user": "Cas",
+    "date": "2026-12-03",
+    "type": "Push",
+    "exercises": [
+      {
+        "name": "spanish squat",
+        "loading": "4x45s@0kg",
+        "rpe": "RPE7"
+      },
+      {
+        "name": "tibialis band curls",
+        "loading": "3x25@0kg",
+        "rpe": "RPE5"
+      },
+      {
+        "name": "strict press",
+        "loading": "3x10@57.5kg",
+        "rpe": "RPE7.5"
+      },
+      {
+        "name": "flat dumbbell press",
+        "loading": "3x12@34kg",
+        "rpe": "RPE7.5"
+      },
+      {
+        "name": "lateral raise",
+        "loading": "3x12@14kg",
+        "rpe": "RPE7.5"
+      },
+      {
+        "name": "standing calf raises",
+        "loading": "3x12@100kg",
+        "rpe": "RPE7.5"
+      }
+    ],
+    "energy": "",
+    "sleep": "",
+    "recovery": "",
+    "kps": {
+      "morning": "3",
+      "post": "3"
+    },
+    "notes": "",
+    "program": {
+      "id": 1792769196387,
+      "slot": "w3s3"
+    }
+  },
+  {
     "id": 1796126579914,
     "user": "Cas",
     "date": "2026-12-01",
