@@ -58,6 +58,7 @@ You are designing a ${PROGRAM_WEEKS}-week resistance training program together w
 - progress: % e1RM gain per week, compounding from week 1.
 - e1rm: the exercise's current estimated 1RM in kg, from the History chart's formula: weight × (1 + reps × (1 + (10 − RPE)/10) / 30), using the best recent set. For bodyweight-loaded exercises (weighted pull-ups, dips) it is the added-weight equivalent. Required when the scheme has computed entries.
 - step: the weight increment (e.g. 2 for dumbbells, 2.5 for barbells, 1 for machines).
+- max (optional): the heaviest weight available, e.g. the gym's heaviest dumbbell. Past it the app keeps that weight and adds reps.
 - day: ${PROGRAM_DAYS.join(', ')}. Ask the athlete which weekday each session falls on.
 - One entry in "sessions" per session per week.
 ${PROGRAM_PRINCIPLES}
@@ -70,7 +71,7 @@ First discuss briefly. Once agreed, output the changes as ONE fenced block tagge
 \`\`\`program-update
 {"sessions":[{"slot":"w5s1","label":"Lower A","type":"Legs","exercises":[{"name":"back squat","loading":"4x4@115kg","rpe":"RPE7","note":""}]}],"weeks":[{"week":5,"focus":"Deload"}]}
 \`\`\`
-If the program has a progression (shown in the status), you can also include "exercises":{"back squat":{"e1rm":135}} to change an exercise's e1rm, step, scheme or note. The app then recomputes that exercise in every planned session. Prefer this over rewriting sessions when only the weights should move.
+If the program has a progression (shown in the status), you can also include "exercises":{"back squat":{"e1rm":135}} to change an exercise's e1rm, step, max, scheme or note. The app then recomputes that exercise in every planned session. Prefer this over rewriting sessions when only the weights should move.
 When done sessions show a consistent gap between planned and logged RPE for an exercise, recalibrate that exercise's remaining loads.
 ${PROGRAM_PRINCIPLES}
 ${PROGRAM_FORMAT}`;
@@ -186,6 +187,11 @@ function progressionExercise(prog, name, week) {
   const total = (ex.e1rm + bw) * (1 + (scheme.progress || 0) / 100) ** (week - 1) / (1 + reps * rpeMult / 30);
   const step = ex.step || 2.5;
   const kg = Math.max(0, Math.round((total - bw) / step) * step);
+  // Equipment cap (e.g. heaviest dumbbell): hold the weight and add reps for the same e1RM
+  if (ex.max && kg > ex.max) {
+    const capReps = Math.round(((total * (1 + reps * rpeMult / 30)) / (ex.max + bw) - 1) * 30 / rpeMult);
+    return { name, loading: `${sets}x${capReps}@${ex.max}kg`, rpe, note: ex.note || '' };
+  }
   return { name, loading: `${sets}x${reps}@${+kg.toFixed(2)}kg`, rpe, note: ex.note || '' };
 }
 
@@ -204,7 +210,7 @@ function normalizeProgression(data) {
     if (!scheme) throw new Error(`Exercise "${name}" uses unknown scheme "${e.scheme}".`);
     const computed = scheme.weeks.some(isComputedEntry);
     if (computed && !(+e.e1rm > 0)) throw new Error(`Exercise "${name}" needs an e1rm for scheme "${e.scheme}".`);
-    ex[name] = { scheme: e.scheme, ...(computed ? { e1rm: +e.e1rm, step: +e.step || 2.5 } : {}), note: e.note || '' };
+    ex[name] = { scheme: e.scheme, ...(computed ? { e1rm: +e.e1rm, step: +e.step || 2.5, ...(+e.max > 0 ? { max: +e.max } : {}) } : {}), note: e.note || '' };
   }
   const sess = sessions.map(s => {
     const names = (s.exercises || []).map(n => String(n).toLowerCase().trim());
@@ -848,6 +854,7 @@ function applyProgramUpdate(updates, weekUpdates, exUpdates = {}) {
     if (!cur) return null;
     if (+e.e1rm > 0 && cur.e1rm) cur.e1rm = +e.e1rm;
     if (+e.step > 0 && cur.e1rm) cur.step = +e.step;
+    if (+e.max > 0 && cur.e1rm) cur.max = +e.max;
     if (prog.schemes[e.scheme] && (!prog.schemes[e.scheme].weeks.some(isComputedEntry) || cur.e1rm)) cur.scheme = e.scheme;
     if (typeof e.note === 'string') cur.note = e.note;
     return name;
