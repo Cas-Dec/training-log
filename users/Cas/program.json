@@ -61,7 +61,8 @@
               "note": ""
             }
           ],
-          "skipped": false
+          "skipped": false,
+          "day": "Mon"
         },
         {
           "slot": "w1s2",
@@ -117,7 +118,8 @@
               "note": "slow tempo, rehab loading"
             }
           ],
-          "skipped": false
+          "skipped": false,
+          "day": "Tue"
         },
         {
           "slot": "w1s3",
@@ -167,7 +169,8 @@
               "note": ""
             }
           ],
-          "skipped": false
+          "skipped": false,
+          "day": "Thu"
         },
         {
           "slot": "w1s4",
@@ -217,7 +220,8 @@
               "note": ""
             }
           ],
-          "skipped": false
+          "skipped": false,
+          "day": "Fri"
         }
       ]
     },
@@ -279,7 +283,8 @@
               "note": ""
             }
           ],
-          "skipped": false
+          "skipped": false,
+          "day": "Mon"
         },
         {
           "slot": "w2s2",
@@ -323,7 +328,8 @@
               "note": ""
             }
           ],
-          "skipped": false
+          "skipped": false,
+          "day": "Tue"
         },
         {
           "slot": "w2s3",
@@ -361,7 +367,8 @@
               "note": ""
             }
           ],
-          "skipped": false
+          "skipped": false,
+          "day": "Thu"
         },
         {
           "slot": "w2s4",
@@ -423,7 +430,8 @@
               "note": ""
             }
           ],
-          "skipped": false
+          "skipped": false,
+          "day": "Fri"
         }
       ]
     },
@@ -485,7 +493,8 @@
               "note": ""
             }
           ],
-          "skipped": false
+          "skipped": false,
+          "day": "Mon"
         },
         {
           "slot": "w3s2",
@@ -529,7 +538,8 @@
               "note": ""
             }
           ],
-          "skipped": false
+          "skipped": false,
+          "day": "Tue"
         },
         {
           "slot": "w3s3",
@@ -550,23 +560,30 @@
             },
             {
               "name": "strict press",
-              "loading": "3x8@55kg",
-              "rpe": "RPE7",
+              "loading": "3x10@57.5kg",
+              "rpe": "RPE7.5",
+              "note": ""
+            },
+            {
+              "name": "flat dumbbell press",
+              "loading": "3x12@34kg",
+              "rpe": "RPE7.5",
               "note": ""
             },
             {
               "name": "lateral raise",
-              "loading": "3x12@16kg",
-              "rpe": "RPE7",
+              "loading": "3x12@14kg",
+              "rpe": "RPE7.5",
               "note": ""
             },
             {
-              "name": "rear delt machine fly",
-              "loading": "3x12@93kg",
-              "rpe": "RPE7",
+              "name": "single leg calf raises",
+              "loading": "3x12@22kg",
+              "rpe": "RPE7.5",
               "note": ""
             }
           ],
+          "day": "Thu",
           "skipped": false
         },
         {
@@ -587,48 +604,37 @@
               "note": "preamble"
             },
             {
-              "name": "seated machine rows",
-              "loading": "3x12@50kg",
+              "name": "squats",
+              "loading": "3x12@67.5kg",
               "rpe": "RPE7",
-              "note": ""
+              "note": "3s down / 3s up"
             },
             {
               "name": "lat pull downs",
               "loading": "3x10@95kg",
-              "rpe": "RPE7",
-              "note": ""
-            },
-            {
-              "name": "bicep curls",
-              "loading": "3x10@18kg",
-              "rpe": "RPE7",
-              "note": ""
-            },
-            {
-              "name": "terminal knee extensions",
-              "loading": "3x25@7.5kg",
-              "rpe": "RPE6",
-              "note": ""
-            },
-            {
-              "name": "standing calf raises",
-              "loading": "3x12@110kg",
-              "rpe": "RPE7",
+              "rpe": "RPE7.5",
               "note": ""
             },
             {
               "name": "nordic hamstring falls",
-              "loading": "3x8@0kg",
-              "rpe": "RPE7",
+              "loading": "3x6@0kg",
+              "rpe": "RPE7.5",
               "note": ""
             },
             {
-              "name": "back extensions",
-              "loading": "3x10@53kg",
-              "rpe": "RPE7",
+              "name": "dumbbell rows",
+              "loading": "3x12@54kg",
+              "rpe": "RPE7.5",
+              "note": ""
+            },
+            {
+              "name": "rear delt machine fly",
+              "loading": "3x12@91kg",
+              "rpe": "RPE7.5",
               "note": ""
             }
           ],
+          "day": "Fri",
           "skipped": false
         }
       ]
@@ -656,41 +662,42 @@
             },
             {
               "name": "incline dumbbell press",
-              "loading": "4x8@38kg",
+              "loading": "3x8@42kg",
               "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "dips",
-              "loading": "4x8@35kg",
+              "loading": "3x8@35kg",
               "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "chest fly",
-              "loading": "3x12@117kg",
+              "loading": "3x12@118kg",
               "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "standing cable triceps extensions",
-              "loading": "3x12@38kg",
+              "loading": "3x12@34kg",
               "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "good mornings",
-              "loading": "3x10@95kg",
+              "loading": "3x12@87.5kg",
               "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "standing calf raises",
-              "loading": "3x12@110kg",
-              "rpe": "RPE7",
+              "loading": "3x12@105kg",
+              "rpe": "RPE8",
               "note": ""
             }
           ],
+          "day": "Mon",
           "skipped": false
         },
         {
@@ -711,30 +718,37 @@
               "note": "preamble"
             },
             {
-              "name": "seated machine rows",
-              "loading": "4x10@50kg",
-              "rpe": "RPE8",
-              "note": ""
+              "name": "squats",
+              "loading": "4x12@70kg",
+              "rpe": "RPE7",
+              "note": "3s down / 3s up"
             },
             {
               "name": "pull-ups",
-              "loading": "4x6@10kg",
+              "loading": "3x8@5kg",
               "rpe": "RPE8",
               "note": ""
             },
             {
-              "name": "rear delt machine fly",
-              "loading": "3x12@97kg",
+              "name": "romanian deadlifts",
+              "loading": "3x8@127.5kg",
+              "rpe": "RPE8",
+              "note": "slow negative"
+            },
+            {
+              "name": "seated machine rows",
+              "loading": "3x12@45kg",
               "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "bicep curls",
-              "loading": "3x10@18kg",
+              "loading": "3x12@18kg",
               "rpe": "RPE8",
               "note": ""
             }
           ],
+          "day": "Tue",
           "skipped": false
         },
         {
@@ -756,7 +770,13 @@
             },
             {
               "name": "strict press",
-              "loading": "3x8@57.5kg",
+              "loading": "3x8@62.5kg",
+              "rpe": "RPE8",
+              "note": ""
+            },
+            {
+              "name": "flat dumbbell press",
+              "loading": "3x12@34kg",
               "rpe": "RPE8",
               "note": ""
             },
@@ -767,12 +787,13 @@
               "note": ""
             },
             {
-              "name": "rear delt machine fly",
-              "loading": "3x12@97kg",
+              "name": "single leg calf raises",
+              "loading": "3x12@24kg",
               "rpe": "RPE8",
               "note": ""
             }
           ],
+          "day": "Thu",
           "skipped": false
         },
         {
@@ -793,33 +814,15 @@
               "note": "preamble"
             },
             {
-              "name": "seated machine rows",
-              "loading": "4x10@50kg",
-              "rpe": "RPE8",
-              "note": ""
+              "name": "squats",
+              "loading": "4x12@70kg",
+              "rpe": "RPE7",
+              "note": "3s down / 3s up"
             },
             {
               "name": "lat pull downs",
-              "loading": "3x10@97.5kg",
+              "loading": "3x8@102.5kg",
               "rpe": "RPE8",
-              "note": ""
-            },
-            {
-              "name": "bicep curls",
-              "loading": "3x10@18kg",
-              "rpe": "RPE8",
-              "note": ""
-            },
-            {
-              "name": "terminal knee extensions",
-              "loading": "3x25@7.5kg",
-              "rpe": "RPE6",
-              "note": ""
-            },
-            {
-              "name": "standing calf raises",
-              "loading": "3x12@110kg",
-              "rpe": "RPE7",
               "note": ""
             },
             {
@@ -829,19 +832,26 @@
               "note": ""
             },
             {
-              "name": "back extensions",
-              "loading": "3x10@60kg",
+              "name": "dumbbell rows",
+              "loading": "3x12@54kg",
+              "rpe": "RPE8",
+              "note": ""
+            },
+            {
+              "name": "rear delt machine fly",
+              "loading": "3x12@93kg",
               "rpe": "RPE8",
               "note": ""
             }
           ],
+          "day": "Fri",
           "skipped": false
         }
       ]
     },
     {
       "week": 5,
-      "focus": "Intensification",
+      "focus": "Deload",
       "sessions": [
         {
           "slot": "w5s1",
@@ -850,8 +860,8 @@
           "exercises": [
             {
               "name": "spanish squat",
-              "loading": "4x45s@0kg",
-              "rpe": "RPE7",
+              "loading": "3x45s@0kg",
+              "rpe": "RPE6",
               "note": "preamble"
             },
             {
@@ -862,41 +872,42 @@
             },
             {
               "name": "incline dumbbell press",
-              "loading": "4x8@40kg",
-              "rpe": "RPE8",
+              "loading": "2x8@40kg",
+              "rpe": "RPE6",
               "note": ""
             },
             {
               "name": "dips",
-              "loading": "4x8@37.5kg",
-              "rpe": "RPE8",
+              "loading": "2x8@30kg",
+              "rpe": "RPE6",
               "note": ""
             },
             {
               "name": "chest fly",
-              "loading": "3x10@120kg",
-              "rpe": "RPE8",
+              "loading": "2x10@119kg",
+              "rpe": "RPE6",
               "note": ""
             },
             {
               "name": "standing cable triceps extensions",
-              "loading": "3x10@38kg",
-              "rpe": "RPE8",
+              "loading": "2x10@34.5kg",
+              "rpe": "RPE6",
               "note": ""
             },
             {
               "name": "good mornings",
-              "loading": "3x8@100kg",
-              "rpe": "RPE8",
+              "loading": "2x10@87.5kg",
+              "rpe": "RPE6",
               "note": ""
             },
             {
               "name": "standing calf raises",
-              "loading": "3x10@115kg",
-              "rpe": "RPE8",
+              "loading": "2x10@110kg",
+              "rpe": "RPE6",
               "note": ""
             }
           ],
+          "day": "Mon",
           "skipped": false
         },
         {
@@ -906,8 +917,8 @@
           "exercises": [
             {
               "name": "spanish squat",
-              "loading": "4x45s@0kg",
-              "rpe": "RPE7",
+              "loading": "3x45s@0kg",
+              "rpe": "RPE6",
               "note": "preamble"
             },
             {
@@ -917,30 +928,37 @@
               "note": "preamble"
             },
             {
-              "name": "seated machine rows",
-              "loading": "4x10@50kg",
-              "rpe": "RPE8",
-              "note": ""
+              "name": "squats",
+              "loading": "3x12@70kg",
+              "rpe": "RPE6",
+              "note": "3s down / 3s up"
             },
             {
               "name": "pull-ups",
-              "loading": "4x6@12.5kg",
-              "rpe": "RPE8",
+              "loading": "2x8@2.5kg",
+              "rpe": "RPE6",
               "note": ""
             },
             {
-              "name": "rear delt machine fly",
-              "loading": "3x10@100kg",
-              "rpe": "RPE8",
+              "name": "romanian deadlifts",
+              "loading": "2x8@125kg",
+              "rpe": "RPE6",
+              "note": "slow negative"
+            },
+            {
+              "name": "seated machine rows",
+              "loading": "2x10@45kg",
+              "rpe": "RPE6",
               "note": ""
             },
             {
               "name": "bicep curls",
-              "loading": "3x8@20kg",
-              "rpe": "RPE8",
+              "loading": "2x10@18kg",
+              "rpe": "RPE6",
               "note": ""
             }
           ],
+          "day": "Tue",
           "skipped": false
         },
         {
@@ -950,8 +968,8 @@
           "exercises": [
             {
               "name": "spanish squat",
-              "loading": "4x45s@0kg",
-              "rpe": "RPE7",
+              "loading": "3x45s@0kg",
+              "rpe": "RPE6",
               "note": "preamble"
             },
             {
@@ -962,23 +980,30 @@
             },
             {
               "name": "strict press",
-              "loading": "3x6@57.5kg",
-              "rpe": "RPE8",
+              "loading": "2x8@60kg",
+              "rpe": "RPE6",
+              "note": ""
+            },
+            {
+              "name": "flat dumbbell press",
+              "loading": "2x10@34kg",
+              "rpe": "RPE6",
               "note": ""
             },
             {
               "name": "lateral raise",
-              "loading": "3x12@16kg",
-              "rpe": "RPE8",
+              "loading": "2x10@16kg",
+              "rpe": "RPE6",
               "note": ""
             },
             {
-              "name": "rear delt machine fly",
-              "loading": "3x10@100kg",
-              "rpe": "RPE8",
+              "name": "single leg calf raises",
+              "loading": "2x10@26kg",
+              "rpe": "RPE6",
               "note": ""
             }
           ],
+          "day": "Thu",
           "skipped": false
         },
         {
@@ -988,8 +1013,8 @@
           "exercises": [
             {
               "name": "spanish squat",
-              "loading": "4x45s@0kg",
-              "rpe": "RPE7",
+              "loading": "3x45s@0kg",
+              "rpe": "RPE6",
               "note": "preamble"
             },
             {
@@ -999,48 +1024,37 @@
               "note": "preamble"
             },
             {
-              "name": "seated machine rows",
-              "loading": "4x10@50kg",
-              "rpe": "RPE8",
-              "note": ""
+              "name": "squats",
+              "loading": "3x12@70kg",
+              "rpe": "RPE6",
+              "note": "3s down / 3s up"
             },
             {
               "name": "lat pull downs",
-              "loading": "3x8@100kg",
-              "rpe": "RPE8",
-              "note": ""
-            },
-            {
-              "name": "bicep curls",
-              "loading": "3x8@20kg",
-              "rpe": "RPE8",
-              "note": ""
-            },
-            {
-              "name": "terminal knee extensions",
-              "loading": "3x25@10kg",
-              "rpe": "RPE7",
-              "note": ""
-            },
-            {
-              "name": "standing calf raises",
-              "loading": "3x10@115kg",
-              "rpe": "RPE8",
+              "loading": "2x8@100kg",
+              "rpe": "RPE6",
               "note": ""
             },
             {
               "name": "nordic hamstring falls",
-              "loading": "3x8@0kg",
-              "rpe": "RPE8",
+              "loading": "2x5@0kg",
+              "rpe": "RPE6",
               "note": ""
             },
             {
-              "name": "back extensions",
-              "loading": "3x10@63kg",
-              "rpe": "RPE8",
+              "name": "dumbbell rows",
+              "loading": "2x10@56kg",
+              "rpe": "RPE6",
+              "note": ""
+            },
+            {
+              "name": "rear delt machine fly",
+              "loading": "2x10@94kg",
+              "rpe": "RPE6",
               "note": ""
             }
           ],
+          "day": "Fri",
           "skipped": false
         }
       ]
@@ -1068,41 +1082,42 @@
             },
             {
               "name": "incline dumbbell press",
-              "loading": "4x8@40kg",
-              "rpe": "RPE8",
+              "loading": "4x8@42kg",
+              "rpe": "RPE7.5",
               "note": ""
             },
             {
               "name": "dips",
-              "loading": "4x8@40kg",
-              "rpe": "RPE8",
+              "loading": "4x8@35kg",
+              "rpe": "RPE7.5",
               "note": ""
             },
             {
               "name": "chest fly",
-              "loading": "3x10@123kg",
-              "rpe": "RPE8",
+              "loading": "3x10@124kg",
+              "rpe": "RPE7.5",
               "note": ""
             },
             {
               "name": "standing cable triceps extensions",
-              "loading": "3x10@40kg",
-              "rpe": "RPE8",
+              "loading": "3x10@36kg",
+              "rpe": "RPE7.5",
               "note": ""
             },
             {
               "name": "good mornings",
-              "loading": "3x8@103kg",
-              "rpe": "RPE8",
+              "loading": "3x10@92.5kg",
+              "rpe": "RPE7.5",
               "note": ""
             },
             {
               "name": "standing calf raises",
-              "loading": "3x10@120kg",
-              "rpe": "RPE8",
+              "loading": "3x10@115kg",
+              "rpe": "RPE7.5",
               "note": ""
             }
           ],
+          "day": "Mon",
           "skipped": false
         },
         {
@@ -1123,30 +1138,37 @@
               "note": "preamble"
             },
             {
-              "name": "seated machine rows",
-              "loading": "4x10@52kg",
-              "rpe": "RPE8",
-              "note": ""
+              "name": "squats",
+              "loading": "4x10@77.5kg",
+              "rpe": "RPE7",
+              "note": "3s down / 3s up"
             },
             {
               "name": "pull-ups",
-              "loading": "4x6@15kg",
-              "rpe": "RPE8",
+              "loading": "4x8@5kg",
+              "rpe": "RPE7.5",
               "note": ""
             },
             {
-              "name": "rear delt machine fly",
-              "loading": "3x10@100kg",
-              "rpe": "RPE8",
+              "name": "romanian deadlifts",
+              "loading": "4x8@130kg",
+              "rpe": "RPE7.5",
+              "note": "slow negative"
+            },
+            {
+              "name": "seated machine rows",
+              "loading": "3x10@47kg",
+              "rpe": "RPE7.5",
               "note": ""
             },
             {
               "name": "bicep curls",
-              "loading": "3x8@20kg",
-              "rpe": "RPE8",
+              "loading": "3x10@18kg",
+              "rpe": "RPE7.5",
               "note": ""
             }
           ],
+          "day": "Tue",
           "skipped": false
         },
         {
@@ -1168,23 +1190,30 @@
             },
             {
               "name": "strict press",
-              "loading": "3x6@60kg",
-              "rpe": "RPE8",
+              "loading": "4x8@62.5kg",
+              "rpe": "RPE7.5",
+              "note": ""
+            },
+            {
+              "name": "flat dumbbell press",
+              "loading": "3x10@36kg",
+              "rpe": "RPE7.5",
               "note": ""
             },
             {
               "name": "lateral raise",
-              "loading": "3x12@16kg",
-              "rpe": "RPE8",
+              "loading": "3x10@16kg",
+              "rpe": "RPE7.5",
               "note": ""
             },
             {
-              "name": "rear delt machine fly",
-              "loading": "3x10@100kg",
-              "rpe": "RPE8",
+              "name": "single leg calf raises",
+              "loading": "3x10@30kg",
+              "rpe": "RPE7.5",
               "note": ""
             }
           ],
+          "day": "Thu",
           "skipped": false
         },
         {
@@ -1205,48 +1234,37 @@
               "note": "preamble"
             },
             {
-              "name": "seated machine rows",
-              "loading": "4x10@52kg",
-              "rpe": "RPE8",
-              "note": ""
+              "name": "squats",
+              "loading": "4x10@77.5kg",
+              "rpe": "RPE7",
+              "note": "3s down / 3s up"
             },
             {
               "name": "lat pull downs",
-              "loading": "3x8@100kg",
-              "rpe": "RPE8",
-              "note": ""
-            },
-            {
-              "name": "bicep curls",
-              "loading": "3x8@20kg",
-              "rpe": "RPE8",
-              "note": ""
-            },
-            {
-              "name": "terminal knee extensions",
-              "loading": "3x25@10kg",
-              "rpe": "RPE7",
-              "note": ""
-            },
-            {
-              "name": "standing calf raises",
-              "loading": "3x10@120kg",
-              "rpe": "RPE8",
+              "loading": "4x8@105kg",
+              "rpe": "RPE7.5",
               "note": ""
             },
             {
               "name": "nordic hamstring falls",
               "loading": "3x8@0kg",
-              "rpe": "RPE8",
+              "rpe": "RPE7.5",
               "note": ""
             },
             {
-              "name": "back extensions",
-              "loading": "3x10@66kg",
-              "rpe": "RPE8",
+              "name": "dumbbell rows",
+              "loading": "3x10@58kg",
+              "rpe": "RPE7.5",
+              "note": ""
+            },
+            {
+              "name": "rear delt machine fly",
+              "loading": "3x10@98kg",
+              "rpe": "RPE7.5",
               "note": ""
             }
           ],
+          "day": "Fri",
           "skipped": false
         }
       ]
@@ -1274,31 +1292,31 @@
             },
             {
               "name": "incline dumbbell press",
-              "loading": "4x6@42kg",
+              "loading": "4x6@46kg",
               "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "dips",
-              "loading": "4x6@42.5kg",
+              "loading": "4x6@45kg",
               "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "chest fly",
-              "loading": "3x10@127kg",
+              "loading": "3x10@126kg",
               "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "standing cable triceps extensions",
-              "loading": "3x10@40.8kg",
+              "loading": "3x10@36.5kg",
               "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "good mornings",
-              "loading": "3x8@107kg",
+              "loading": "3x10@95kg",
               "rpe": "RPE8",
               "note": ""
             },
@@ -1309,6 +1327,7 @@
               "note": ""
             }
           ],
+          "day": "Mon",
           "skipped": false
         },
         {
@@ -1329,30 +1348,37 @@
               "note": "preamble"
             },
             {
-              "name": "seated machine rows",
-              "loading": "4x8@52kg",
-              "rpe": "RPE8",
-              "note": ""
+              "name": "squats",
+              "loading": "4x10@80kg",
+              "rpe": "RPE7.5",
+              "note": "3s down / 3s up"
             },
             {
               "name": "pull-ups",
-              "loading": "4x5@17.5kg",
+              "loading": "4x6@12.5kg",
               "rpe": "RPE8",
               "note": ""
             },
             {
-              "name": "rear delt machine fly",
-              "loading": "3x10@103kg",
+              "name": "romanian deadlifts",
+              "loading": "4x6@140kg",
+              "rpe": "RPE8",
+              "note": "slow negative"
+            },
+            {
+              "name": "seated machine rows",
+              "loading": "3x10@48kg",
               "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "bicep curls",
-              "loading": "3x8@20kg",
-              "rpe": "RPE8.5",
+              "loading": "3x10@18kg",
+              "rpe": "RPE8",
               "note": ""
             }
           ],
+          "day": "Tue",
           "skipped": false
         },
         {
@@ -1374,23 +1400,30 @@
             },
             {
               "name": "strict press",
-              "loading": "3x6@60kg",
+              "loading": "4x6@67.5kg",
+              "rpe": "RPE8",
+              "note": ""
+            },
+            {
+              "name": "flat dumbbell press",
+              "loading": "3x10@36kg",
               "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "lateral raise",
-              "loading": "3x12@18kg",
+              "loading": "3x10@16kg",
               "rpe": "RPE8",
               "note": ""
             },
             {
-              "name": "rear delt machine fly",
-              "loading": "3x10@103kg",
+              "name": "single leg calf raises",
+              "loading": "3x10@32kg",
               "rpe": "RPE8",
               "note": ""
             }
           ],
+          "day": "Thu",
           "skipped": false
         },
         {
@@ -1411,32 +1444,14 @@
               "note": "preamble"
             },
             {
-              "name": "seated machine rows",
-              "loading": "4x8@52kg",
-              "rpe": "RPE8",
-              "note": ""
+              "name": "squats",
+              "loading": "4x10@80kg",
+              "rpe": "RPE7.5",
+              "note": "3s down / 3s up"
             },
             {
               "name": "lat pull downs",
-              "loading": "3x8@102.5kg",
-              "rpe": "RPE8",
-              "note": ""
-            },
-            {
-              "name": "bicep curls",
-              "loading": "3x8@20kg",
-              "rpe": "RPE8.5",
-              "note": ""
-            },
-            {
-              "name": "terminal knee extensions",
-              "loading": "3x25@12.5kg",
-              "rpe": "RPE7",
-              "note": ""
-            },
-            {
-              "name": "standing calf raises",
-              "loading": "3x10@120kg",
+              "loading": "4x6@112.5kg",
               "rpe": "RPE8",
               "note": ""
             },
@@ -1447,12 +1462,19 @@
               "note": ""
             },
             {
-              "name": "back extensions",
-              "loading": "3x10@70kg",
+              "name": "dumbbell rows",
+              "loading": "3x10@58kg",
+              "rpe": "RPE8",
+              "note": ""
+            },
+            {
+              "name": "rear delt machine fly",
+              "loading": "3x10@100kg",
               "rpe": "RPE8",
               "note": ""
             }
           ],
+          "day": "Fri",
           "skipped": false
         }
       ]
@@ -1480,32 +1502,32 @@
             },
             {
               "name": "incline dumbbell press",
-              "loading": "4x6@42kg",
-              "rpe": "RPE8.5",
+              "loading": "4x6@46kg",
+              "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "dips",
-              "loading": "4x6@45kg",
-              "rpe": "RPE8.5",
+              "loading": "4x6@47.5kg",
+              "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "chest fly",
-              "loading": "3x10@130kg",
-              "rpe": "RPE8.5",
+              "loading": "3x10@127kg",
+              "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "standing cable triceps extensions",
-              "loading": "3x10@40.8kg",
-              "rpe": "RPE8.5",
+              "loading": "3x10@37kg",
+              "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "good mornings",
-              "loading": "3x8@110kg",
-              "rpe": "RPE8.5",
+              "loading": "3x10@95kg",
+              "rpe": "RPE8",
               "note": ""
             },
             {
@@ -1515,6 +1537,7 @@
               "note": ""
             }
           ],
+          "day": "Mon",
           "skipped": false
         },
         {
@@ -1535,30 +1558,37 @@
               "note": "preamble"
             },
             {
-              "name": "seated machine rows",
-              "loading": "4x8@54kg",
-              "rpe": "RPE8.5",
-              "note": ""
+              "name": "squats",
+              "loading": "4x8@85kg",
+              "rpe": "RPE7.5",
+              "note": "3s down / 3s up"
             },
             {
               "name": "pull-ups",
-              "loading": "4x5@20kg",
-              "rpe": "RPE8.5",
+              "loading": "4x6@15kg",
+              "rpe": "RPE8",
               "note": ""
             },
             {
-              "name": "rear delt machine fly",
-              "loading": "3x10@105kg",
-              "rpe": "RPE8.5",
+              "name": "romanian deadlifts",
+              "loading": "4x6@142.5kg",
+              "rpe": "RPE8",
+              "note": "slow negative"
+            },
+            {
+              "name": "seated machine rows",
+              "loading": "3x10@48kg",
+              "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "bicep curls",
-              "loading": "3x8@20kg",
-              "rpe": "RPE8.5",
+              "loading": "3x10@18kg",
+              "rpe": "RPE8",
               "note": ""
             }
           ],
+          "day": "Tue",
           "skipped": false
         },
         {
@@ -1580,23 +1610,30 @@
             },
             {
               "name": "strict press",
-              "loading": "3x5@62.5kg",
-              "rpe": "RPE8.5",
-              "note": ""
-            },
-            {
-              "name": "lateral raise",
-              "loading": "3x12@18kg",
+              "loading": "4x6@67.5kg",
               "rpe": "RPE8",
               "note": ""
             },
             {
-              "name": "rear delt machine fly",
-              "loading": "3x10@105kg",
-              "rpe": "RPE8.5",
+              "name": "flat dumbbell press",
+              "loading": "3x10@36kg",
+              "rpe": "RPE8",
+              "note": ""
+            },
+            {
+              "name": "lateral raise",
+              "loading": "3x10@16kg",
+              "rpe": "RPE8",
+              "note": ""
+            },
+            {
+              "name": "single leg calf raises",
+              "loading": "3x10@32kg",
+              "rpe": "RPE8",
               "note": ""
             }
           ],
+          "day": "Thu",
           "skipped": false
         },
         {
@@ -1617,32 +1654,14 @@
               "note": "preamble"
             },
             {
-              "name": "seated machine rows",
-              "loading": "4x8@54kg",
-              "rpe": "RPE8.5",
-              "note": ""
+              "name": "squats",
+              "loading": "4x8@85kg",
+              "rpe": "RPE7.5",
+              "note": "3s down / 3s up"
             },
             {
               "name": "lat pull downs",
-              "loading": "3x8@105kg",
-              "rpe": "RPE8.5",
-              "note": ""
-            },
-            {
-              "name": "bicep curls",
-              "loading": "3x8@20kg",
-              "rpe": "RPE8.5",
-              "note": ""
-            },
-            {
-              "name": "terminal knee extensions",
-              "loading": "3x25@12.5kg",
-              "rpe": "RPE7",
-              "note": ""
-            },
-            {
-              "name": "standing calf raises",
-              "loading": "3x10@120kg",
+              "loading": "4x6@115kg",
               "rpe": "RPE8",
               "note": ""
             },
@@ -1653,19 +1672,26 @@
               "note": ""
             },
             {
-              "name": "back extensions",
-              "loading": "3x10@73kg",
+              "name": "dumbbell rows",
+              "loading": "3x10@60kg",
+              "rpe": "RPE8",
+              "note": ""
+            },
+            {
+              "name": "rear delt machine fly",
+              "loading": "3x10@100kg",
               "rpe": "RPE8",
               "note": ""
             }
           ],
+          "day": "Fri",
           "skipped": false
         }
       ]
     },
     {
       "week": 9,
-      "focus": "Peak",
+      "focus": "Intensification",
       "sessions": [
         {
           "slot": "w9s1",
@@ -1686,41 +1712,42 @@
             },
             {
               "name": "incline dumbbell press",
-              "loading": "4x5@44kg",
+              "loading": "4x5@48kg",
               "rpe": "RPE8.5",
               "note": ""
             },
             {
               "name": "dips",
-              "loading": "4x5@47.5kg",
+              "loading": "4x5@52.5kg",
               "rpe": "RPE8.5",
               "note": ""
             },
             {
               "name": "chest fly",
-              "loading": "4x8@130kg",
+              "loading": "3x8@137kg",
               "rpe": "RPE8.5",
               "note": ""
             },
             {
               "name": "standing cable triceps extensions",
-              "loading": "3x8@40.8kg",
+              "loading": "3x8@39.5kg",
               "rpe": "RPE8.5",
               "note": ""
             },
             {
               "name": "good mornings",
-              "loading": "3x6@113kg",
+              "loading": "3x8@102.5kg",
               "rpe": "RPE8.5",
               "note": ""
             },
             {
               "name": "standing calf raises",
-              "loading": "3x8@120kg",
-              "rpe": "RPE8",
+              "loading": "3x8@135kg",
+              "rpe": "RPE8.5",
               "note": ""
             }
           ],
+          "day": "Mon",
           "skipped": false
         },
         {
@@ -1741,10 +1768,10 @@
               "note": "preamble"
             },
             {
-              "name": "seated machine rows",
-              "loading": "4x8@54kg",
-              "rpe": "RPE8.5",
-              "note": ""
+              "name": "squats",
+              "loading": "4x8@87.5kg",
+              "rpe": "RPE8",
+              "note": "3s down / 3s up"
             },
             {
               "name": "pull-ups",
@@ -1753,18 +1780,25 @@
               "note": ""
             },
             {
-              "name": "rear delt machine fly",
-              "loading": "3x8@107kg",
+              "name": "romanian deadlifts",
+              "loading": "4x5@150kg",
+              "rpe": "RPE8.5",
+              "note": "slow negative"
+            },
+            {
+              "name": "seated machine rows",
+              "loading": "3x8@52kg",
               "rpe": "RPE8.5",
               "note": ""
             },
             {
               "name": "bicep curls",
-              "loading": "3x6@20kg",
+              "loading": "3x8@20kg",
               "rpe": "RPE8.5",
               "note": ""
             }
           ],
+          "day": "Tue",
           "skipped": false
         },
         {
@@ -1786,23 +1820,30 @@
             },
             {
               "name": "strict press",
-              "loading": "3x5@62.5kg",
+              "loading": "4x5@72.5kg",
+              "rpe": "RPE8.5",
+              "note": ""
+            },
+            {
+              "name": "flat dumbbell press",
+              "loading": "3x8@40kg",
               "rpe": "RPE8.5",
               "note": ""
             },
             {
               "name": "lateral raise",
-              "loading": "3x10@18kg",
+              "loading": "3x8@18kg",
               "rpe": "RPE8.5",
               "note": ""
             },
             {
-              "name": "rear delt machine fly",
-              "loading": "3x8@107kg",
+              "name": "single leg calf raises",
+              "loading": "3x8@42kg",
               "rpe": "RPE8.5",
               "note": ""
             }
           ],
+          "day": "Thu",
           "skipped": false
         },
         {
@@ -1823,48 +1864,37 @@
               "note": "preamble"
             },
             {
-              "name": "seated machine rows",
-              "loading": "4x8@54kg",
-              "rpe": "RPE8.5",
-              "note": ""
+              "name": "squats",
+              "loading": "4x8@87.5kg",
+              "rpe": "RPE8",
+              "note": "3s down / 3s up"
             },
             {
               "name": "lat pull downs",
-              "loading": "3x6@105kg",
-              "rpe": "RPE8.5",
-              "note": ""
-            },
-            {
-              "name": "bicep curls",
-              "loading": "3x6@20kg",
-              "rpe": "RPE8.5",
-              "note": ""
-            },
-            {
-              "name": "terminal knee extensions",
-              "loading": "3x25@15kg",
-              "rpe": "RPE7",
-              "note": ""
-            },
-            {
-              "name": "standing calf raises",
-              "loading": "3x8@120kg",
+              "loading": "4x5@120kg",
               "rpe": "RPE8.5",
               "note": ""
             },
             {
               "name": "nordic hamstring falls",
               "loading": "3x8@0kg",
-              "rpe": "RPE8",
+              "rpe": "RPE8.5",
               "note": ""
             },
             {
-              "name": "back extensions",
-              "loading": "3x8@73kg",
+              "name": "dumbbell rows",
+              "loading": "3x8@64kg",
+              "rpe": "RPE8.5",
+              "note": ""
+            },
+            {
+              "name": "rear delt machine fly",
+              "loading": "3x8@108kg",
               "rpe": "RPE8.5",
               "note": ""
             }
           ],
+          "day": "Fri",
           "skipped": false
         }
       ]
@@ -1892,41 +1922,42 @@
             },
             {
               "name": "incline dumbbell press",
-              "loading": "4x5@44kg",
+              "loading": "4x5@48kg",
               "rpe": "RPE8.5",
               "note": ""
             },
             {
               "name": "dips",
-              "loading": "4x5@50kg",
+              "loading": "4x5@55kg",
               "rpe": "RPE8.5",
               "note": ""
             },
             {
               "name": "chest fly",
-              "loading": "4x8@130kg",
-              "rpe": "RPE8.5",
+              "loading": "3x8@136kg",
+              "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "standing cable triceps extensions",
-              "loading": "3x8@40.8kg",
-              "rpe": "RPE8.5",
+              "loading": "3x8@39.5kg",
+              "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "good mornings",
-              "loading": "3x6@115kg",
-              "rpe": "RPE8.5",
+              "loading": "3x8@100kg",
+              "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "standing calf raises",
-              "loading": "3x8@120kg",
+              "loading": "3x8@135kg",
               "rpe": "RPE8",
               "note": ""
             }
           ],
+          "day": "Mon",
           "skipped": false
         },
         {
@@ -1947,30 +1978,37 @@
               "note": "preamble"
             },
             {
-              "name": "seated machine rows",
-              "loading": "4x8@56kg",
-              "rpe": "RPE8.5",
-              "note": ""
+              "name": "squats",
+              "loading": "4x6@95kg",
+              "rpe": "RPE8",
+              "note": "3s down / 3s up"
             },
             {
               "name": "pull-ups",
-              "loading": "4x5@22.5kg",
+              "loading": "4x5@20kg",
               "rpe": "RPE8.5",
               "note": ""
             },
             {
-              "name": "rear delt machine fly",
-              "loading": "3x8@107kg",
+              "name": "romanian deadlifts",
+              "loading": "4x5@150kg",
               "rpe": "RPE8.5",
+              "note": "slow negative"
+            },
+            {
+              "name": "seated machine rows",
+              "loading": "3x8@52kg",
+              "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "bicep curls",
-              "loading": "3x6@20kg",
-              "rpe": "RPE8.5",
+              "loading": "3x8@20kg",
+              "rpe": "RPE8",
               "note": ""
             }
           ],
+          "day": "Tue",
           "skipped": false
         },
         {
@@ -1992,23 +2030,30 @@
             },
             {
               "name": "strict press",
-              "loading": "3x5@65kg",
+              "loading": "4x5@72.5kg",
               "rpe": "RPE8.5",
+              "note": ""
+            },
+            {
+              "name": "flat dumbbell press",
+              "loading": "3x8@38kg",
+              "rpe": "RPE8",
               "note": ""
             },
             {
               "name": "lateral raise",
-              "loading": "3x10@18kg",
-              "rpe": "RPE8.5",
+              "loading": "3x8@18kg",
+              "rpe": "RPE8",
               "note": ""
             },
             {
-              "name": "rear delt machine fly",
-              "loading": "3x8@107kg",
-              "rpe": "RPE8.5",
+              "name": "single leg calf raises",
+              "loading": "3x8@42kg",
+              "rpe": "RPE8",
               "note": ""
             }
           ],
+          "day": "Thu",
           "skipped": false
         },
         {
@@ -2029,32 +2074,14 @@
               "note": "preamble"
             },
             {
-              "name": "seated machine rows",
-              "loading": "4x8@56kg",
-              "rpe": "RPE8.5",
-              "note": ""
+              "name": "squats",
+              "loading": "4x6@95kg",
+              "rpe": "RPE8",
+              "note": "3s down / 3s up"
             },
             {
               "name": "lat pull downs",
-              "loading": "3x6@107.5kg",
-              "rpe": "RPE8.5",
-              "note": ""
-            },
-            {
-              "name": "bicep curls",
-              "loading": "3x6@20kg",
-              "rpe": "RPE8.5",
-              "note": ""
-            },
-            {
-              "name": "terminal knee extensions",
-              "loading": "3x25@15kg",
-              "rpe": "RPE7",
-              "note": ""
-            },
-            {
-              "name": "standing calf raises",
-              "loading": "3x8@120kg",
+              "loading": "4x5@122.5kg",
               "rpe": "RPE8.5",
               "note": ""
             },
@@ -2065,12 +2092,19 @@
               "note": ""
             },
             {
-              "name": "back extensions",
-              "loading": "3x8@76kg",
-              "rpe": "RPE8.5",
+              "name": "dumbbell rows",
+              "loading": "3x8@64kg",
+              "rpe": "RPE8",
+              "note": ""
+            },
+            {
+              "name": "rear delt machine fly",
+              "loading": "3x8@108kg",
+              "rpe": "RPE8",
               "note": ""
             }
           ],
+          "day": "Fri",
           "skipped": false
         }
       ]
@@ -2098,41 +2132,42 @@
             },
             {
               "name": "incline dumbbell press",
-              "loading": "4x4@46kg",
+              "loading": "3x4@50kg",
               "rpe": "RPE9",
               "note": ""
             },
             {
               "name": "dips",
-              "loading": "4x5@50kg",
+              "loading": "3x4@62.5kg",
               "rpe": "RPE9",
               "note": ""
             },
             {
               "name": "chest fly",
-              "loading": "4x8@130kg",
-              "rpe": "RPE9",
+              "loading": "3x8@138kg",
+              "rpe": "RPE8.5",
               "note": ""
             },
             {
               "name": "standing cable triceps extensions",
-              "loading": "3x8@40.8kg",
-              "rpe": "RPE9",
+              "loading": "3x8@40kg",
+              "rpe": "RPE8.5",
               "note": ""
             },
             {
               "name": "good mornings",
-              "loading": "3x6@115kg",
-              "rpe": "RPE9",
+              "loading": "3x8@102.5kg",
+              "rpe": "RPE8.5",
               "note": ""
             },
             {
               "name": "standing calf raises",
-              "loading": "3x8@120kg",
-              "rpe": "RPE8",
+              "loading": "3x8@140kg",
+              "rpe": "RPE8.5",
               "note": ""
             }
           ],
+          "day": "Mon",
           "skipped": false
         },
         {
@@ -2153,30 +2188,37 @@
               "note": "preamble"
             },
             {
-              "name": "seated machine rows",
-              "loading": "4x6@56kg",
-              "rpe": "RPE9",
-              "note": ""
+              "name": "squats",
+              "loading": "4x6@97.5kg",
+              "rpe": "RPE8",
+              "note": "3s down / 3s up"
             },
             {
               "name": "pull-ups",
-              "loading": "4x4@25kg",
+              "loading": "3x4@25kg",
               "rpe": "RPE9",
               "note": ""
             },
             {
-              "name": "rear delt machine fly",
-              "loading": "3x8@107kg",
+              "name": "romanian deadlifts",
+              "loading": "3x4@157.5kg",
               "rpe": "RPE9",
+              "note": "slow negative"
+            },
+            {
+              "name": "seated machine rows",
+              "loading": "3x8@53kg",
+              "rpe": "RPE8.5",
               "note": ""
             },
             {
               "name": "bicep curls",
-              "loading": "3x6@22kg",
-              "rpe": "RPE9",
+              "loading": "3x8@20kg",
+              "rpe": "RPE8.5",
               "note": ""
             }
           ],
+          "day": "Tue",
           "skipped": false
         },
         {
@@ -2198,23 +2240,30 @@
             },
             {
               "name": "strict press",
-              "loading": "3x4@65kg",
+              "loading": "3x4@75kg",
               "rpe": "RPE9",
               "note": ""
             },
             {
-              "name": "lateral raise",
-              "loading": "3x10@18kg",
+              "name": "flat dumbbell press",
+              "loading": "3x8@40kg",
               "rpe": "RPE8.5",
               "note": ""
             },
             {
-              "name": "rear delt machine fly",
-              "loading": "3x8@107kg",
-              "rpe": "RPE9",
+              "name": "lateral raise",
+              "loading": "3x8@18kg",
+              "rpe": "RPE8.5",
+              "note": ""
+            },
+            {
+              "name": "single leg calf raises",
+              "loading": "3x8@42kg",
+              "rpe": "RPE8.5",
               "note": ""
             }
           ],
+          "day": "Thu",
           "skipped": false
         },
         {
@@ -2235,48 +2284,37 @@
               "note": "preamble"
             },
             {
-              "name": "seated machine rows",
-              "loading": "4x6@56kg",
-              "rpe": "RPE9",
-              "note": ""
+              "name": "squats",
+              "loading": "4x6@97.5kg",
+              "rpe": "RPE8",
+              "note": "3s down / 3s up"
             },
             {
               "name": "lat pull downs",
-              "loading": "3x5@110kg",
-              "rpe": "RPE9",
-              "note": ""
-            },
-            {
-              "name": "bicep curls",
-              "loading": "3x6@22kg",
-              "rpe": "RPE9",
-              "note": ""
-            },
-            {
-              "name": "terminal knee extensions",
-              "loading": "3x25@15kg",
-              "rpe": "RPE7",
-              "note": ""
-            },
-            {
-              "name": "standing calf raises",
-              "loading": "3x8@120kg",
+              "loading": "3x4@127.5kg",
               "rpe": "RPE9",
               "note": ""
             },
             {
               "name": "nordic hamstring falls",
               "loading": "3x8@0kg",
-              "rpe": "RPE8",
+              "rpe": "RPE8.5",
               "note": ""
             },
             {
-              "name": "back extensions",
-              "loading": "3x8@80kg",
-              "rpe": "RPE9",
+              "name": "dumbbell rows",
+              "loading": "3x8@64kg",
+              "rpe": "RPE8.5",
+              "note": ""
+            },
+            {
+              "name": "rear delt machine fly",
+              "loading": "3x8@109kg",
+              "rpe": "RPE8.5",
               "note": ""
             }
           ],
+          "day": "Fri",
           "skipped": false
         }
       ]
@@ -2304,41 +2342,42 @@
             },
             {
               "name": "incline dumbbell press",
-              "loading": "2x8@36kg",
+              "loading": "2x6@46kg",
               "rpe": "RPE6",
               "note": ""
             },
             {
               "name": "dips",
-              "loading": "2x8@30kg",
+              "loading": "2x6@47.5kg",
               "rpe": "RPE6",
               "note": ""
             },
             {
               "name": "chest fly",
-              "loading": "2x10@107kg",
+              "loading": "2x10@124kg",
               "rpe": "RPE6",
               "note": ""
             },
             {
               "name": "standing cable triceps extensions",
-              "loading": "2x10@34kg",
+              "loading": "2x10@36kg",
               "rpe": "RPE6",
               "note": ""
             },
             {
               "name": "good mornings",
-              "loading": "2x8@90kg",
+              "loading": "2x10@92.5kg",
               "rpe": "RPE6",
               "note": ""
             },
             {
               "name": "standing calf raises",
-              "loading": "2x10@100kg",
+              "loading": "2x10@115kg",
               "rpe": "RPE6",
               "note": ""
             }
           ],
+          "day": "Mon",
           "skipped": false
         },
         {
@@ -2359,30 +2398,37 @@
               "note": "preamble"
             },
             {
-              "name": "seated machine rows",
-              "loading": "2x10@46kg",
+              "name": "squats",
+              "loading": "3x10@85kg",
               "rpe": "RPE6",
-              "note": ""
+              "note": "3s down / 3s up"
             },
             {
               "name": "pull-ups",
-              "loading": "2x6@0kg",
+              "loading": "2x6@15kg",
               "rpe": "RPE6",
               "note": ""
             },
             {
-              "name": "rear delt machine fly",
-              "loading": "2x10@86kg",
+              "name": "romanian deadlifts",
+              "loading": "2x6@142.5kg",
+              "rpe": "RPE6",
+              "note": "slow negative"
+            },
+            {
+              "name": "seated machine rows",
+              "loading": "2x10@47kg",
               "rpe": "RPE6",
               "note": ""
             },
             {
               "name": "bicep curls",
-              "loading": "2x8@16kg",
+              "loading": "2x10@18kg",
               "rpe": "RPE6",
               "note": ""
             }
           ],
+          "day": "Tue",
           "skipped": false
         },
         {
@@ -2404,23 +2450,30 @@
             },
             {
               "name": "strict press",
-              "loading": "2x6@52.5kg",
+              "loading": "2x6@67.5kg",
+              "rpe": "RPE6",
+              "note": ""
+            },
+            {
+              "name": "flat dumbbell press",
+              "loading": "2x10@36kg",
               "rpe": "RPE6",
               "note": ""
             },
             {
               "name": "lateral raise",
-              "loading": "2x10@14kg",
+              "loading": "2x10@16kg",
               "rpe": "RPE6",
               "note": ""
             },
             {
-              "name": "rear delt machine fly",
-              "loading": "2x10@86kg",
+              "name": "single leg calf raises",
+              "loading": "2x10@30kg",
               "rpe": "RPE6",
               "note": ""
             }
           ],
+          "day": "Thu",
           "skipped": false
         },
         {
@@ -2441,51 +2494,323 @@
               "note": "preamble"
             },
             {
-              "name": "seated machine rows",
-              "loading": "2x10@46kg",
+              "name": "squats",
+              "loading": "3x10@85kg",
               "rpe": "RPE6",
-              "note": ""
+              "note": "3s down / 3s up"
             },
             {
               "name": "lat pull downs",
-              "loading": "2x8@90kg",
-              "rpe": "RPE6",
-              "note": ""
-            },
-            {
-              "name": "bicep curls",
-              "loading": "2x8@16kg",
-              "rpe": "RPE6",
-              "note": ""
-            },
-            {
-              "name": "terminal knee extensions",
-              "loading": "2x25@10kg",
-              "rpe": "RPE6",
-              "note": ""
-            },
-            {
-              "name": "standing calf raises",
-              "loading": "2x10@100kg",
+              "loading": "2x6@115kg",
               "rpe": "RPE6",
               "note": ""
             },
             {
               "name": "nordic hamstring falls",
-              "loading": "2x6@0kg",
+              "loading": "2x5@0kg",
               "rpe": "RPE6",
               "note": ""
             },
             {
-              "name": "back extensions",
-              "loading": "2x8@60kg",
+              "name": "dumbbell rows",
+              "loading": "2x10@58kg",
+              "rpe": "RPE6",
+              "note": ""
+            },
+            {
+              "name": "rear delt machine fly",
+              "loading": "2x10@98kg",
               "rpe": "RPE6",
               "note": ""
             }
           ],
+          "day": "Fri",
           "skipped": false
         }
       ]
     }
-  ]
+  ],
+  "progression": {
+    "schemes": {
+      "main": {
+        "progress": 1,
+        "weeks": [
+          "3x10 RPE7",
+          "3x10 RPE7",
+          "3x10 RPE7.5",
+          "3x8 RPE8",
+          "2x8 RPE6",
+          "4x8 RPE7.5",
+          "4x6 RPE8",
+          "4x6 RPE8",
+          "4x5 RPE8.5",
+          "4x5 RPE8.5",
+          "3x4 RPE9",
+          "2x6 RPE6"
+        ]
+      },
+      "acc": {
+        "progress": 0.5,
+        "weeks": [
+          "3x12 RPE7",
+          "3x12 RPE7",
+          "3x12 RPE7.5",
+          "3x12 RPE8",
+          "2x10 RPE6",
+          "3x10 RPE7.5",
+          "3x10 RPE8",
+          "3x10 RPE8",
+          "3x8 RPE8.5",
+          "3x8 RPE8",
+          "3x8 RPE8.5",
+          "2x10 RPE6"
+        ]
+      },
+      "hsr": {
+        "progress": 2,
+        "weeks": [
+          "3x15 RPE6.5",
+          "3x15 RPE6.5",
+          "3x12 RPE7",
+          "4x12 RPE7",
+          "3x12 RPE6",
+          "4x10 RPE7",
+          "4x10 RPE7.5",
+          "4x8 RPE7.5",
+          "4x8 RPE8",
+          "4x6 RPE8",
+          "4x6 RPE8",
+          "3x10 RPE6"
+        ]
+      },
+      "iso": {
+        "weeks": [
+          "3x45s@0kg RPE7",
+          "3x45s@0kg RPE7",
+          "4x45s@0kg RPE7",
+          "4x45s@0kg RPE7",
+          "3x45s@0kg RPE6",
+          "4x45s@0kg RPE7",
+          "4x45s@0kg RPE7",
+          "4x45s@0kg RPE7",
+          "4x45s@0kg RPE7",
+          "4x45s@0kg RPE7",
+          "4x45s@0kg RPE7",
+          "3x45s@0kg RPE6"
+        ]
+      },
+      "tib": {
+        "weeks": [
+          "3x25@0kg RPE5",
+          "3x25@0kg RPE5",
+          "3x25@0kg RPE5",
+          "3x25@0kg RPE5",
+          "3x25@0kg RPE5",
+          "3x25@0kg RPE5",
+          "3x25@0kg RPE5",
+          "3x25@0kg RPE5",
+          "3x25@0kg RPE5",
+          "3x25@0kg RPE5",
+          "3x25@0kg RPE5",
+          "3x25@0kg RPE5"
+        ]
+      },
+      "nordic": {
+        "weeks": [
+          "3x6@0kg RPE7",
+          "3x6@0kg RPE7",
+          "3x6@0kg RPE7.5",
+          "3x8@0kg RPE8",
+          "2x5@0kg RPE6",
+          "3x8@0kg RPE7.5",
+          "3x8@0kg RPE8",
+          "3x8@0kg RPE8",
+          "3x8@0kg RPE8.5",
+          "3x8@0kg RPE8",
+          "3x8@0kg RPE8.5",
+          "2x5@0kg RPE6"
+        ]
+      }
+    },
+    "exercises": {
+      "spanish squat": {
+        "scheme": "iso",
+        "note": "preamble"
+      },
+      "tibialis band curls": {
+        "scheme": "tib",
+        "note": "preamble"
+      },
+      "nordic hamstring falls": {
+        "scheme": "nordic",
+        "note": ""
+      },
+      "incline dumbbell press": {
+        "scheme": "main",
+        "e1rm": 52.8,
+        "step": 2,
+        "note": ""
+      },
+      "dips": {
+        "scheme": "main",
+        "e1rm": 67.1,
+        "step": 2.5,
+        "note": ""
+      },
+      "chest fly": {
+        "scheme": "acc",
+        "e1rm": 171.8,
+        "step": 1,
+        "note": ""
+      },
+      "standing cable triceps extensions": {
+        "scheme": "acc",
+        "e1rm": 49.7,
+        "step": 0.5,
+        "note": ""
+      },
+      "good mornings": {
+        "scheme": "acc",
+        "e1rm": 127.5,
+        "step": 2.5,
+        "note": ""
+      },
+      "standing calf raises": {
+        "scheme": "acc",
+        "e1rm": 191.5,
+        "step": 5,
+        "note": ""
+      },
+      "squats": {
+        "scheme": "hsr",
+        "e1rm": 99.4,
+        "step": 2.5,
+        "note": "3s down / 3s up"
+      },
+      "pull-ups": {
+        "scheme": "main",
+        "e1rm": 29.7,
+        "step": 2.5,
+        "note": ""
+      },
+      "romanian deadlifts": {
+        "scheme": "main",
+        "e1rm": 164.1,
+        "step": 2.5,
+        "note": "slow negative"
+      },
+      "seated machine rows": {
+        "scheme": "acc",
+        "e1rm": 65.3,
+        "step": 1,
+        "note": ""
+      },
+      "bicep curls": {
+        "scheme": "acc",
+        "e1rm": 24.9,
+        "step": 2,
+        "note": ""
+      },
+      "strict press": {
+        "scheme": "main",
+        "e1rm": 78.8,
+        "step": 2.5,
+        "note": ""
+      },
+      "flat dumbbell press": {
+        "scheme": "acc",
+        "e1rm": 49.2,
+        "step": 2,
+        "note": ""
+      },
+      "lateral raise": {
+        "scheme": "acc",
+        "e1rm": 22,
+        "step": 2,
+        "note": ""
+      },
+      "single leg calf raises": {
+        "scheme": "acc",
+        "e1rm": 73.6,
+        "step": 2,
+        "note": ""
+      },
+      "lat pull downs": {
+        "scheme": "main",
+        "e1rm": 132.6,
+        "step": 2.5,
+        "note": ""
+      },
+      "dumbbell rows": {
+        "scheme": "acc",
+        "e1rm": 80,
+        "step": 2,
+        "note": ""
+      },
+      "rear delt machine fly": {
+        "scheme": "acc",
+        "e1rm": 135.8,
+        "step": 1,
+        "note": ""
+      }
+    },
+    "sessions": [
+      {
+        "label": "Push A",
+        "type": "Push",
+        "day": "Mon",
+        "exercises": [
+          "spanish squat",
+          "tibialis band curls",
+          "incline dumbbell press",
+          "dips",
+          "chest fly",
+          "standing cable triceps extensions",
+          "good mornings",
+          "standing calf raises"
+        ]
+      },
+      {
+        "label": "Pull+Legs A",
+        "type": "Pull",
+        "day": "Tue",
+        "exercises": [
+          "spanish squat",
+          "tibialis band curls",
+          "squats",
+          "pull-ups",
+          "romanian deadlifts",
+          "seated machine rows",
+          "bicep curls"
+        ]
+      },
+      {
+        "label": "Push B",
+        "type": "Push",
+        "day": "Thu",
+        "exercises": [
+          "spanish squat",
+          "tibialis band curls",
+          "strict press",
+          "flat dumbbell press",
+          "lateral raise",
+          "single leg calf raises"
+        ]
+      },
+      {
+        "label": "Pull+Legs B",
+        "type": "Pull",
+        "day": "Fri",
+        "exercises": [
+          "spanish squat",
+          "tibialis band curls",
+          "squats",
+          "lat pull downs",
+          "nordic hamstring falls",
+          "dumbbell rows",
+          "rear delt machine fly"
+        ]
+      }
+    ]
+  }
 }

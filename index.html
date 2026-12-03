@@ -322,6 +322,8 @@
   .strain-ex { font-family: var(--font-mono); color: var(--accent); }
   .strain-progress { font-size: 12px; font-weight: 400; color: var(--muted); margin-left: 6px; }
   .strain-opt { margin-bottom: 8px; text-align: left; }
+  .recal-row { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; line-height: 1.5; margin-bottom: 14px; cursor: pointer; }
+  .recal-row input { margin-top: 4px; flex-shrink: 0; }
   .btn-link { background: none; border: none; color: var(--muted); font-size: 12px; padding: 6px 0; text-decoration: underline; cursor: pointer; }
   .btn-link:hover { color: var(--text); }
 
@@ -606,6 +608,7 @@
   <div id="program-outline" style="display:none">
     <div id="program-weeks"></div>
     <div style="display:flex;gap:10px;margin-top:16px;flex-wrap:wrap">
+      <button class="btn btn-primary" id="program-next-btn" style="display:none" onclick="startNextBlock()">✦ Plan next block</button>
       <button class="btn btn-secondary" onclick="setProgramEditing(true)">Adjust program</button>
       <button class="btn btn-ghost btn-danger" onclick="deleteProgram()">Delete program</button>
     </div>
@@ -739,6 +742,11 @@
 <!-- ── STRAIN CALIBRATION MODAL ── -->
 <div id="strain-modal" class="modal-overlay">
   <div class="modal-panel" id="strain-body"></div>
+</div>
+
+<!-- After strain-modal so it stacks on top when both open after a save -->
+<div id="recal-modal" class="modal-overlay">
+  <div class="modal-panel" id="recal-body"></div>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
@@ -1534,6 +1542,7 @@ async function saveSession() {
 
   resetForm();
   startStrainCalibration(toCalibrate);
+  if (!original) offerRecalibration(session); // editing an old session shouldn't move the plan
 }
 
 function setStatus(msg, type) {
@@ -2399,6 +2408,7 @@ function tuneLoadings() {
 const PROGRAM_WEEKS = 12;
 const PROGRAM_GOALS = ['Strength', 'Hypertrophy', 'Power', 'Endurance', 'Injury rehab', 'Maintenance'];
 const PROGRAM_TYPES = ['Pull', 'Push', 'Legs', 'Upper body', 'Full body', 'Accessory'];
+const PROGRAM_DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
 
 // Default exercise library for the setup form, so a user without a log still
 // has something to pick from. Names follow exercises.json where they overlap.
@@ -2424,21 +2434,36 @@ let programEditing = false;
 const PROGRAM_FORMAT = `Loading strings use the training log's exact format:
 - "<sets>x<reps>@<weight>kg", several set groups comma-separated: "3x8@60kg, 1x6@65kg"
 - timed sets: "3x30s@0kg"; bodyweight with no added load: "@0kg"; bands: "3x12@red"
-- always prescribe concrete weights, derived from the athlete's recent performance in the log
+- explicit loading strings always carry concrete weights, derived from the athlete's recent performance in the log
 rpe is a target like "RPE8" (or ""). note is an optional short cue (tempo, rest, substitution rule), else "".
 Exercise names are lower-case; reuse a name exactly as it appears in the log when the exercise has been done before.
 Session type is one of: ${PROGRAM_TYPES.join(', ')}. Resistance sessions only — sports and cardio are logged separately.
 Output JSON compactly (no indentation, no comments) to save space.`;
 
+// Design rules for both creating and adjusting, learned from programs that drifted.
+const PROGRAM_PRINCIPLES = `Programming rules:
+- Rank the athlete's goals (user context). The top goal gets its own progressive work; e.g. tendon rehab needs load that climbs over the weeks, not only a static isometric.
+- The log also holds sports and cardio. Plan around that load (frequency, impact, which days) and keep lower-body volume sensible on top of it.
+- Starting loads: calibrate from the last ~4 weeks of the log, so week-1 weights hit the target RPE. If recent sets are well below the all-time best, start from recent. Progress so each week's weight follows from its reps and RPE.
+- Keep sessions similar in length (within one exercise of each other) and make each label match its content.
+- Deload every 4–6 weeks, not only at the end.`;
+
 const PROGRAM_INSTRUCTIONS = `## Task: design a ${PROGRAM_WEEKS}-week program
 You are designing a ${PROGRAM_WEEKS}-week resistance training program together with the athlete. Their full user directory (training log, context, loading lookup, bodyweight, …) is included below.
 
 1. First discuss: propose the overall structure (phases, weekly split, progression scheme, deloads) and ask any clarifying questions. Keep it short. Do not output the full program until the athlete agrees with the structure.
-2. Once agreed, output the complete program as ONE fenced block tagged \`program\`:
+2. Once agreed, output the program as ONE fenced block tagged \`program\`. It is a template: the same sessions repeat every week, and the app computes every weight.
 \`\`\`program
-{"weeks":[{"week":1,"focus":"Accumulation","sessions":[{"label":"Lower A","type":"Legs","exercises":[{"name":"back squat","loading":"4x5@120kg","rpe":"RPE8","note":""}]}]}]}
+{"weeks":[{"week":1,"focus":"Accumulation"}],"schemes":{"main":{"progress":1,"weeks":["3x10 RPE7"]},"warmup":{"weeks":["3x45s@0kg RPE7"]}},"exercises":{"back squat":{"scheme":"main","e1rm":140,"step":2.5,"note":""},"spanish squat":{"scheme":"warmup"}},"sessions":[{"label":"Lower A","type":"Legs","day":"Mon","exercises":["spanish squat","back squat"]}]}
 \`\`\`
-Exactly ${PROGRAM_WEEKS} weeks, each with the requested number of sessions per week.
+(The example is truncated: "weeks" and every scheme's "weeks" have exactly ${PROGRAM_WEEKS} entries.)
+- A scheme entry is "<sets>x<reps> RPE<n>", from which the app computes the weight, or a literal loading containing "@" (e.g. "3x45s@0kg RPE7", "3x8@0kg RPE8") for timed, unloaded or band work.
+- progress: % e1RM gain per week, compounding from week 1.
+- e1rm: the exercise's current estimated 1RM in kg, from the History chart's formula: weight × (1 + reps × (1 + (10 − RPE)/10) / 30), using the best recent set. For bodyweight-loaded exercises (weighted pull-ups, dips) it is the added-weight equivalent. Required when the scheme has computed entries.
+- step: the weight increment (e.g. 2 for dumbbells, 2.5 for barbells, 1 for machines).
+- day: ${PROGRAM_DAYS.join(', ')}. Ask the athlete which weekday each session falls on.
+- One entry in "sessions" per session per week.
+${PROGRAM_PRINCIPLES}
 ${PROGRAM_FORMAT}`;
 
 const PROGRAM_ADJUST_INSTRUCTIONS = `## Task: adjust the current program
@@ -2448,6 +2473,9 @@ First discuss briefly. Once agreed, output the changes as ONE fenced block tagge
 \`\`\`program-update
 {"sessions":[{"slot":"w5s1","label":"Lower A","type":"Legs","exercises":[{"name":"back squat","loading":"4x4@115kg","rpe":"RPE7","note":""}]}],"weeks":[{"week":5,"focus":"Deload"}]}
 \`\`\`
+If the program has a progression (shown in the status), you can also include "exercises":{"back squat":{"e1rm":135}} to change an exercise's e1rm, step, scheme or note. The app then recomputes that exercise in every planned session. Prefer this over rewriting sessions when only the weights should move.
+When done sessions show a consistent gap between planned and logged RPE for an exercise, recalibrate that exercise's remaining loads.
+${PROGRAM_PRINCIPLES}
 ${PROGRAM_FORMAT}`;
 
 function esc(s) {
@@ -2471,7 +2499,7 @@ function slotWeek(slot) { return +slot.match(/^w(\d+)/)[1]; }
 
 function slotLabel(s) {
   const [, w, n] = s.slot.match(/^w(\d+)s(\d+)/);
-  return `W${w} · S${n}${s.label ? ' · ' + s.label : ''}`;
+  return `W${w} · S${n}${s.day ? ' · ' + s.day : ''}${s.label ? ' · ' + s.label : ''}`;
 }
 
 function slotLog(slot) {
@@ -2534,8 +2562,144 @@ function normalizeProgramSession(s, slot) {
       const rpe = normRpe(e.rpe);
       return { name: (e.name || '').toLowerCase().trim(), loading: e.loading || '', rpe: rpe ? `RPE${rpe}` : '', note: e.note || '' };
     }).filter(e => e.name),
+    ...(PROGRAM_DAYS.includes(s.day) ? { day: s.day } : {}), // absent → applyProgramUpdate keeps the old day
     skipped: false,
   };
+}
+
+// ── Progression: the app computes the weights ──
+// program.progression = { schemes: { key: { progress, weeks[12] } }, exercises: { name: { scheme, e1rm, step, note } }, sessions: [{ label, type, day, exercises: [names] }] }
+// e1RM follows parseLoading() (the History chart); for bodyweight-loaded exercises it is the added-weight equivalent.
+
+function parseSchemeEntry(entry) {
+  const m = String(entry || '').trim().match(/^(.*?)\s*(?:RPE\s*([\d.]+))?$/i);
+  return { set: m[1].trim(), rpe: m[2] ? `RPE${+m[2]}` : '' };
+}
+
+function isComputedEntry(entry) { return !parseSchemeEntry(entry).set.includes('@'); }
+
+// The exercise as planned in `week`: a literal scheme entry as-is, else the weight that hits sets×reps at the RPE.
+function progressionExercise(prog, name, week) {
+  const ex = prog.exercises[name], scheme = prog.schemes[ex.scheme];
+  const { set, rpe } = parseSchemeEntry(scheme.weeks[week - 1]);
+  if (!isComputedEntry(scheme.weeks[week - 1])) return { name, loading: set, rpe, note: ex.note || '' };
+  const [, sets, reps] = set.match(/^(\d+)\s*x\s*(\d+)$/i);
+  const bw = isBodyweightLoadedExercise(name) ? BODYWEIGHT_KG : 0;
+  const rpeMult = 1 + (10 - (+normRpe(rpe) || 10)) / 10;
+  const total = (ex.e1rm + bw) * (1 + (scheme.progress || 0) / 100) ** (week - 1) / (1 + reps * rpeMult / 30);
+  const step = ex.step || 2.5;
+  const kg = Math.max(0, Math.round((total - bw) / step) * step);
+  return { name, loading: `${sets}x${reps}@${+kg.toFixed(2)}kg`, rpe, note: ex.note || '' };
+}
+
+function normalizeProgression(data) {
+  const { schemes, exercises, sessions } = data;
+  if (!schemes || !exercises || !Array.isArray(sessions) || !sessions.length) throw new Error('The program needs schemes, exercises and sessions.');
+  for (const [key, s] of Object.entries(schemes)) {
+    if (!Array.isArray(s.weeks) || s.weeks.length !== PROGRAM_WEEKS) throw new Error(`Scheme "${key}" needs ${PROGRAM_WEEKS} weekly entries.`);
+    const bad = s.weeks.find(w => isComputedEntry(w) && !/^\d+\s*x\s*\d+$/i.test(parseSchemeEntry(w).set));
+    if (bad !== undefined) throw new Error(`Scheme "${key}" has an entry "${bad}" that is neither "3x10 RPE7" nor a loading with "@".`);
+  }
+  const ex = {};
+  for (const [raw, e] of Object.entries(exercises)) {
+    const name = raw.toLowerCase().trim();
+    const scheme = schemes[e.scheme];
+    if (!scheme) throw new Error(`Exercise "${name}" uses unknown scheme "${e.scheme}".`);
+    const computed = scheme.weeks.some(isComputedEntry);
+    if (computed && !(+e.e1rm > 0)) throw new Error(`Exercise "${name}" needs an e1rm for scheme "${e.scheme}".`);
+    ex[name] = { scheme: e.scheme, ...(computed ? { e1rm: +e.e1rm, step: +e.step || 2.5 } : {}), note: e.note || '' };
+  }
+  const sess = sessions.map(s => {
+    const names = (s.exercises || []).map(n => String(n).toLowerCase().trim());
+    const missing = names.find(n => !ex[n]);
+    if (missing) throw new Error(`Session "${s.label}" uses "${missing}", which has no entry under exercises.`);
+    return { label: s.label || '', type: s.type, ...(PROGRAM_DAYS.includes(s.day) ? { day: s.day } : {}), exercises: names };
+  });
+  return { schemes, exercises: ex, sessions: sess };
+}
+
+function expandProgression(prog, focus = []) {
+  return Array.from({ length: PROGRAM_WEEKS }, (_, i) => ({
+    week: i + 1,
+    focus: focus[i] || '',
+    sessions: prog.sessions.map((s, j) => normalizeProgramSession(
+      { ...s, exercises: s.exercises.map(n => progressionExercise(prog, n, i + 1)) }, `w${i + 1}s${j + 1}`)),
+  }));
+}
+
+// Recomputes `names` in every still-planned slot; done and skipped slots keep what they had.
+function rematerialize(names) {
+  const prog = program.progression;
+  for (const w of program.weeks) for (const s of w.sessions) {
+    if (s.skipped || slotLog(s.slot)) continue;
+    s.exercises = s.exercises.map(e => names.includes(e.name) && prog.exercises[e.name]
+      ? progressionExercise(prog, e.name, w.week) : e);
+  }
+}
+
+// Total-load e1RM of a loading string (bodyweight included), or null.
+function totalE1rm(name, loading, rpe) {
+  const bw = isBodyweightLoadedExercise(name);
+  return parseLoading(loading, rpe, { bodyweight: bw, bodyweightKg: BODYWEIGHT_KG }).e1rm;
+}
+
+// ── Recalibration ──
+// After a program session is saved, exercises logged ≥ ~1 RPE off plan are offered
+// for rescaling; the athlete picks which (a bad day shouldn't move the whole block).
+let recal = null;
+
+function offerRecalibration(session) {
+  const prog = program?.progression;
+  const slot = prog && session.program?.id === program.id && programSlots().find(s => s.slot === session.program.slot);
+  if (!slot) return;
+  const week = slotWeek(slot.slot);
+  const logged = new Map((session.exercises || []).map(e => [(e.name || '').toLowerCase().trim(), e]));
+  const items = [];
+  for (const p of slot.exercises) {
+    const ex = prog.exercises[p.name], a = logged.get(p.name);
+    if (!ex?.e1rm || !a?.rpe || !p.rpe || !isComputedEntry(prog.schemes[ex.scheme].weeks[week - 1])) continue;
+    const plannedE1 = totalE1rm(p.name, p.loading, p.rpe), loggedE1 = totalE1rm(p.name, a.loading, a.rpe);
+    if (!plannedE1 || !loggedE1) continue;
+    const ratio = loggedE1 / plannedE1;
+    if (Math.abs(ratio - 1) < 0.025) continue; // ≈ 1 RPE at 10 reps
+    const bw = isBodyweightLoadedExercise(p.name) ? BODYWEIGHT_KG : 0;
+    const e1rm = +((ex.e1rm + bw) * ratio - bw).toFixed(1);
+    const next = programSlots().find(s => s.slot !== slot.slot && !s.skipped && !slotLog(s.slot) && s.exercises.some(e => e.name === p.name));
+    const nextBefore = next?.exercises.find(e => e.name === p.name);
+    const nextAfter = next && progressionExercise({ ...prog, exercises: { ...prog.exercises, [p.name]: { ...ex, e1rm } } }, p.name, slotWeek(next.slot));
+    items.push({ name: p.name, planned: p, actual: a, ratio, e1rm, nextBefore, nextAfter });
+  }
+  if (!items.length) return;
+  recal = items;
+  document.getElementById('recal-body').innerHTML = `
+    <div class="modal-header"><h3>Update the program?</h3>
+      <button class="modal-close" onclick="closeRecal()" aria-label="Keep the plan">×</button></div>
+    <p>These went differently from the plan. Tick the ones that reflect your real level to rescale them for the rest of the block. Leave a bad (or great) day unticked.</p>
+    ${items.map((it, i) => `
+      <label class="recal-row"><input type="checkbox" checked data-i="${i}">
+        <span><strong>${esc(it.name)}</strong> · ${it.ratio > 1 ? 'easier' : 'harder'} than planned (e1RM ${it.ratio > 1 ? '+' : ''}${((it.ratio - 1) * 100).toFixed(0)}%)<br>
+        planned ${esc(fmtEx(it.planned))} · did ${esc(fmtEx(it.actual))}
+        ${it.nextBefore ? `<br>next: ${esc(fmtEx(it.nextBefore))} → ${esc(fmtEx(it.nextAfter))}` : ''}</span></label>`).join('')}
+    <button class="btn btn-primary btn-full" onclick="applyRecal()">Update selected</button>
+    <button class="btn btn-ghost btn-full" style="margin-top:8px" onclick="closeRecal()">Keep the plan</button>`;
+  document.getElementById('recal-modal').classList.add('active');
+}
+
+function applyRecal() {
+  const picked = [...document.querySelectorAll('#recal-body input:checked')].map(c => recal[+c.dataset.i]);
+  picked.forEach(it => { program.progression.exercises[it.name].e1rm = it.e1rm; });
+  if (picked.length) {
+    rematerialize(picked.map(it => it.name));
+    saveProgramLocally();
+    selectProgramSlot(document.getElementById('program-slot').value);
+    showToast(`Updated ${picked.map(it => it.name).join(', ')} for the rest of the block.`);
+  }
+  closeRecal();
+}
+
+function closeRecal() {
+  document.getElementById('recal-modal').classList.remove('active');
+  recal = null;
 }
 
 // Slot ids are assigned from position, so they're always unique.
@@ -2580,6 +2744,8 @@ function renderProgram() {
     const slots = programSlots();
     const done = slots.filter(s => slotLog(s.slot)).length;
     subtitle.textContent = `Started ${program.created} · ${done}/${slots.length} sessions done`;
+    const next = nextSlot();
+    document.getElementById('program-next-btn').style.display = !next || slotWeek(next.slot) >= PROGRAM_WEEKS ? '' : 'none';
     renderProgramOutline();
   }
 }
@@ -2851,7 +3017,7 @@ function historySummary() {
     const best = bestSet(name);
     const last = mine.filter(s => (s.exercises || []).some(e => (e.name || '').toLowerCase().trim() === name))
       .reduce((d, s) => s.date > d ? s.date : d, '');
-    return `- ${name} — best ${best ? fmtBest(name, best.reps, best.weight) : 'unknown'}; last done ${last}`;
+    return `- ${name} — best ${best ? `${fmtBest(name, best.reps, best.weight)} (e1RM ${best.e1rm.toFixed(1)})` : 'unknown'}; last done ${last}`;
   });
   return [
     `Last 12 weeks: ${recent.length} sessions (~${(recent.length / 12).toFixed(1)}/week): ${[...types].map(([t, n]) => `${t} ${n}`).join(', ') || 'none'}`,
@@ -2866,6 +3032,35 @@ function startProgramFromHistory() {
     'Infer my current split, training frequency and priorities from my log. Propose a structure first, and ask me about anything you can\'t infer (e.g. goals per exercise, sessions per week, schedule).',
   ].join('\n\n');
   openProgramChat({ mode: 'create', setup: null, messages: [] });
+  askProgramCoach(q);
+}
+
+// Carryover: plan the next block from this one's template and how each exercise ended.
+function startNextBlock() {
+  const prog = program.progression;
+  const latest = new Map(); // name → e1RM (added-weight equivalent) from the block's most recent logged set
+  for (const s of [...programSlots()].reverse()) {
+    const log = slotLog(s.slot);
+    for (const e of log?.exercises || []) {
+      const name = (e.name || '').toLowerCase().trim();
+      const total = e.rpe && totalE1rm(name, e.loading, e.rpe);
+      if (total && !latest.has(name)) latest.set(name, total - (isBodyweightLoadedExercise(name) ? BODYWEIGHT_KG : 0));
+    }
+  }
+  const names = prog ? Object.keys(prog.exercises) : [...new Set(programSlots().flatMap(s => s.exercises.map(e => e.name)))];
+  const rows = names.map(n => {
+    const start = prog?.exercises[n]?.e1rm;
+    const end = latest.get(n);
+    return `- ${n}: start e1RM ${start ? start.toFixed(1) : 'n/a'} → end ${end ? end.toFixed(1) : 'not logged'}`;
+  });
+  const done = programSlots().filter(s => slotLog(s.slot)).length;
+  const q = [
+    `My ${PROGRAM_WEEKS}-week block (started ${program.created}) is finishing: ${done}/${programSlots().length} sessions done. Let's plan the next block.`,
+    prog ? `Previous template (keep the sessions and days unless something should change):\n${JSON.stringify({ schemes: prog.schemes, sessions: prog.sessions })}` : '',
+    `Per exercise, e1RM at the start of the block and from its last logged set:\n${rows.join('\n')}`,
+    'Start each exercise from its end-of-block e1RM (or a sensible value if it was not logged). Propose the structure and any changes first.',
+  ].filter(Boolean).join('\n\n');
+  openProgramChat({ mode: 'create', setup: program.setup, messages: [] });
   askProgramCoach(q);
 }
 
@@ -2913,12 +3108,23 @@ async function userDirText() {
 }
 
 function programStatusText() {
-  const lines = [`CURRENT PROGRAM (created ${program.created})`, `Setup: ${JSON.stringify(program.setup)}`];
+  const slots = programSlots();
+  const done = slots.filter(s => slotLog(s.slot)).length;
+  const skipped = slots.filter(s => s.skipped && !slotLog(s.slot)).length;
+  const weeksIn = Math.max(1, Math.ceil((Date.now() - new Date(program.created)) / (7 * 864e5)));
+  const recent = sessions.filter(s => (s.user || 'Cas') === currentUser && s.date >= new Date(Date.now() - 28 * 864e5).toISOString().slice(0, 10));
+  const lifting = recent.filter(s => (s.exercises || []).length).length;
+  const lines = [
+    `CURRENT PROGRAM (created ${program.created}, now ~week ${weeksIn} by calendar)`,
+    `Setup: ${JSON.stringify(program.setup)}`,
+    `Adherence: ${done}/${slots.length} sessions done, ${skipped} skipped, next is ${nextSlot()?.slot || 'none'}. Last 4 weeks: ${lifting} resistance sessions (~${(lifting / 4).toFixed(1)}/week) and ${recent.length - lifting} other sessions.`,
+    ...(program.progression ? [`Progression (weights below are computed from this): ${JSON.stringify({ schemes: program.progression.schemes, exercises: program.progression.exercises })}`] : []),
+  ];
   for (const w of program.weeks) {
     lines.push(`Week ${w.week}${w.focus ? ' — ' + w.focus : ''}`);
     for (const s of w.sessions) {
       const log = slotLog(s.slot);
-      lines.push(`  ${s.slot} ${s.label} (${s.type}) [${log ? 'done ' + log.date : s.skipped ? 'skipped' : 'planned'}]`);
+      lines.push(`  ${s.slot}${s.day ? ' ' + s.day : ''} ${s.label} (${s.type}) [${log ? 'done ' + log.date : s.skipped ? 'skipped' : 'planned'}]`);
       for (const r of slotRows(s)) {
         const name = (r.planned || r.actual).name;
         const note = r.planned?.note ? ` — ${r.planned.note}` : '';
@@ -2983,17 +3189,28 @@ function renderProgramReply(div, text) {
     try { data = JSON.parse(json); } catch(e) { warn(`Couldn't parse the ${kind} block (${e.message}). Ask the coach to output it again.`); continue; }
 
     if (kind === 'program') {
-      let weeks;
-      try { weeks = normalizeProgram(data); } catch(e) { warn(e.message + ' Ask the coach to fix it.'); continue; }
+      let weeks, progression = null;
+      try {
+        // Template format (app computes weights) or the older explicit week-by-week format
+        if (data.schemes) {
+          progression = normalizeProgression(data);
+          weeks = expandProgression(progression, (data.weeks || []).map(w => w.focus));
+        } else weeks = normalizeProgram(data);
+      } catch(e) { warn(e.message + ' Ask the coach to fix it.'); continue; }
       div.insertAdjacentHTML('beforeend', `<div class="prog-preview">${weeksHtml(weeks, { preview: true })}</div>`);
-      addReplyButton(div, '✓ Save program', () => saveNewProgram(weeks));
+      addReplyButton(div, '✓ Save program', () => saveNewProgram(weeks, progression));
     } else {
       if (!program) { warn('There is no active program to update.'); continue; }
-      if (!Array.isArray(data.sessions)) { warn('The update has no session list. Ask the coach to fix it.'); continue; }
+      const exUpdates = data.exercises && program.progression ? data.exercises : {};
+      if (!Array.isArray(data.sessions) && !Object.keys(exUpdates).length) { warn('The update has no sessions or exercises. Ask the coach to fix it.'); continue; }
       let updates;
-      try { updates = data.sessions.map(s => normalizeProgramSession(s, s.slot)); } catch(e) { warn(e.message); continue; }
-      div.insertAdjacentHTML('beforeend', `<div class="prog-preview">${updates.map(s => sessionHtml(s, { preview: true })).join('')}</div>`);
-      addReplyButton(div, '↻ Apply changes', btn => { btn.textContent = applyProgramUpdate(updates, data.weeks || []); });
+      try { updates = (data.sessions || []).map(s => normalizeProgramSession(s, s.slot)); } catch(e) { warn(e.message); continue; }
+      const exHtml = Object.entries(exUpdates).map(([n, e]) => {
+        const cur = program.progression.exercises[n.toLowerCase().trim()];
+        return `<div class="prog-ex"><span class="prog-ex-name">${esc(n)}</span><span class="prog-ex-load">${cur ? '' : 'unknown exercise · '}${Object.entries(e).map(([k, v]) => `${esc(k)}: ${esc(cur?.[k] ?? '—')} → ${esc(v)}`).join(', ')}</span></div>`;
+      }).join('');
+      div.insertAdjacentHTML('beforeend', `<div class="prog-preview">${exHtml}${updates.map(s => sessionHtml(s, { preview: true })).join('')}</div>`);
+      addReplyButton(div, '↻ Apply changes', btn => { btn.textContent = applyProgramUpdate(updates, data.weeks || [], exUpdates); });
     }
   }
   if (!blocks.length && /```program/.test(text))
@@ -3009,11 +3226,12 @@ function addReplyButton(div, label, onClick) {
   div.appendChild(btn);
 }
 
-function saveNewProgram(weeks) {
+function saveNewProgram(weeks, progression = null) {
   program = {
     id: Date.now(),
     created: new Date().toISOString().split('T')[0],
     setup: programChat?.setup || program?.setup || null,
+    ...(progression ? { progression } : {}),
     weeks,
   };
   saveProgramLocally();
@@ -3025,10 +3243,23 @@ function saveNewProgram(weeks) {
 }
 
 // Replaces planned sessions only; done/skipped/unknown slots are left alone.
-function applyProgramUpdate(updates, weekUpdates) {
+function applyProgramUpdate(updates, weekUpdates, exUpdates = {}) {
+  // Anchor changes first, so explicit session replacements below still win.
+  const prog = program.progression;
+  const changed = Object.entries(exUpdates).map(([raw, e]) => {
+    const name = raw.toLowerCase().trim(), cur = prog?.exercises[name];
+    if (!cur) return null;
+    if (+e.e1rm > 0 && cur.e1rm) cur.e1rm = +e.e1rm;
+    if (+e.step > 0 && cur.e1rm) cur.step = +e.step;
+    if (prog.schemes[e.scheme] && (!prog.schemes[e.scheme].weeks.some(isComputedEntry) || cur.e1rm)) cur.scheme = e.scheme;
+    if (typeof e.note === 'string') cur.note = e.note;
+    return name;
+  }).filter(Boolean);
+  if (changed.length) rematerialize(changed);
+
   const bySlot = new Map(programSlots().map(s => [s.slot, s]));
   const ignored = [];
-  let applied = 0;
+  let applied = changed.length;
   for (const u of updates) {
     const cur = bySlot.get(u.slot);
     if (!cur || cur.skipped || slotLog(u.slot)) { ignored.push(u.slot); continue; }
@@ -3043,7 +3274,7 @@ function applyProgramUpdate(updates, weekUpdates) {
   const selected = document.getElementById('program-slot').value;
   if (updates.some(u => u.slot === selected)) selectProgramSlot(selected);
   else renderProgramBanner(selected);
-  return `✓ Applied ${applied} session${applied === 1 ? '' : 's'}${ignored.length ? ` (ignored ${ignored.join(', ')}: done, skipped or unknown)` : ''}`;
+  return `✓ Applied ${applied} change${applied === 1 ? '' : 's'}${ignored.length ? ` (ignored ${ignored.join(', ')}: done, skipped or unknown)` : ''}`;
 }
 
 // ── Outline ──

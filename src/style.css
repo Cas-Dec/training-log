@@ -315,6 +315,8 @@
   .strain-ex { font-family: var(--font-mono); color: var(--accent); }
   .strain-progress { font-size: 12px; font-weight: 400; color: var(--muted); margin-left: 6px; }
   .strain-opt { margin-bottom: 8px; text-align: left; }
+  .recal-row { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; line-height: 1.5; margin-bottom: 14px; cursor: pointer; }
+  .recal-row input { margin-top: 4px; flex-shrink: 0; }
   .btn-link { background: none; border: none; color: var(--muted); font-size: 12px; padding: 6px 0; text-decoration: underline; cursor: pointer; }
   .btn-link:hover { color: var(--text); }
 

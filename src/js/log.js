@@ -185,6 +185,7 @@ async function saveSession() {
 
   resetForm();
   startStrainCalibration(toCalibrate);
+  if (!original) offerRecalibration(session); // editing an old session shouldn't move the plan
 }
 
 function setStatus(msg, type) {
