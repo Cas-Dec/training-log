@@ -1,5 +1,65 @@
 [
   {
+    "id": 1796388894309,
+    "user": "Cas",
+    "date": "2026-12-04",
+    "type": "Pull",
+    "exercises": [
+      {
+        "name": "spanish squat",
+        "loading": "4x45s@0kg",
+        "rpe": "RPE7"
+      },
+      {
+        "name": "tibialis band curls",
+        "loading": "3x25@0kg",
+        "rpe": "RPE5"
+      },
+      {
+        "name": "squats",
+        "loading": "3x12@60kg",
+        "rpe": "RPE5"
+      },
+      {
+        "name": "lat pull downs",
+        "loading": "3x10@93kg",
+        "rpe": "RPE8"
+      },
+      {
+        "name": "nordic hamstring falls",
+        "loading": "3x6@0kg",
+        "rpe": "RPE7.5"
+      },
+      {
+        "name": "seated nss machine rows",
+        "loading": "3x12@93kg",
+        "rpe": "RPE8"
+      },
+      {
+        "name": "rear delt machine fly",
+        "loading": "3x12@93kg",
+        "rpe": "RPE7.5"
+      },
+      {
+        "name": "bicep curls",
+        "loading": "3x15@16kg",
+        "rpe": "RPE8"
+      }
+    ],
+    "energy": "",
+    "sleep": "",
+    "recovery": "",
+    "kps": {
+      "morning": "4",
+      "post": "4"
+    },
+    "notes": "",
+    "program": {
+      "id": 1792769196387,
+      "slot": "w3s4"
+    }
+  },
+  {
     "id": 1796301538353,
     "user": "Cas",
     "date": "2026-12-03",
