@@ -1,5 +1,26 @@
 [
   {
+    "id": 1796648092945,
+    "user": "Cas",
+    "date": "2026-12-06",
+    "type": "Badminton",
+    "duration": "60",
+    "intensity": "very high",
+    "hr": {
+      "avg": null,
+      "max": null
+    },
+    "exercises": [],
+    "energy": "",
+    "sleep": "",
+    "recovery": "",
+    "kps": {
+      "morning": "3.5",
+      "post": "4.5"
+    },
+    "notes": ""
+  },
+  {
     "id": 1796388894309,
     "user": "Cas",
     "date": "2026-12-04",
