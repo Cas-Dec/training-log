@@ -872,7 +872,7 @@
             },
             {
               "name": "incline dumbbell press",
-              "loading": "2x8@40kg",
+              "loading": "2x8@38kg",
               "rpe": "RPE6",
               "note": ""
             },
@@ -1082,7 +1082,7 @@
             },
             {
               "name": "incline dumbbell press",
-              "loading": "4x8@42kg",
+              "loading": "4x8@40kg",
               "rpe": "RPE7.5",
               "note": ""
             },
@@ -1292,7 +1292,7 @@
             },
             {
               "name": "incline dumbbell press",
-              "loading": "4x6@46kg",
+              "loading": "4x6@44kg",
               "rpe": "RPE8",
               "note": ""
             },
@@ -1502,7 +1502,7 @@
             },
             {
               "name": "incline dumbbell press",
-              "loading": "4x6@46kg",
+              "loading": "4x6@44kg",
               "rpe": "RPE8",
               "note": ""
             },
@@ -1712,7 +1712,7 @@
             },
             {
               "name": "incline dumbbell press",
-              "loading": "4x5@48kg",
+              "loading": "4x5@46kg",
               "rpe": "RPE8.5",
               "note": ""
             },
@@ -1922,7 +1922,7 @@
             },
             {
               "name": "incline dumbbell press",
-              "loading": "4x5@48kg",
+              "loading": "4x5@46kg",
               "rpe": "RPE8.5",
               "note": ""
             },
@@ -2132,7 +2132,7 @@
             },
             {
               "name": "incline dumbbell press",
-              "loading": "3x4@50kg",
+              "loading": "3x4@48kg",
               "rpe": "RPE9",
               "note": ""
             },
@@ -2342,7 +2342,7 @@
             },
             {
               "name": "incline dumbbell press",
-              "loading": "2x6@46kg",
+              "loading": "2x6@44kg",
               "rpe": "RPE6",
               "note": ""
             },
@@ -2667,7 +2667,7 @@
       },
       "incline dumbbell press": {
         "scheme": "main",
-        "e1rm": 52.8,
+        "e1rm": 50.3,
         "step": 2,
         "note": ""
       },
