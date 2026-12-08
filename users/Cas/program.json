@@ -815,7 +815,7 @@
             },
             {
               "name": "squats",
-              "loading": "4x12@70kg",
+              "loading": "4x12@72.5kg",
               "rpe": "RPE7",
               "note": "3s down / 3s up"
             },
@@ -833,7 +833,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x12@40kg",
+              "loading": "3x12@38kg",
               "rpe": "RPE8",
               "note": "strict form"
             },
@@ -929,7 +929,7 @@
             },
             {
               "name": "squats",
-              "loading": "3x12@70kg",
+              "loading": "3x12@72.5kg",
               "rpe": "RPE6",
               "note": "3s down / 3s up"
             },
@@ -947,7 +947,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "2x10@40kg",
+              "loading": "2x10@39kg",
               "rpe": "RPE6",
               "note": "strict form"
             },
@@ -1025,7 +1025,7 @@
             },
             {
               "name": "squats",
-              "loading": "3x12@70kg",
+              "loading": "3x12@72.5kg",
               "rpe": "RPE6",
               "note": "3s down / 3s up"
             },
@@ -1043,7 +1043,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "2x10@40kg",
+              "loading": "2x10@39kg",
               "rpe": "RPE6",
               "note": "strict form"
             },
@@ -1139,7 +1139,7 @@
             },
             {
               "name": "squats",
-              "loading": "4x10@77.5kg",
+              "loading": "4x10@80kg",
               "rpe": "RPE7",
               "note": "3s down / 3s up"
             },
@@ -1157,7 +1157,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x10@42kg",
+              "loading": "3x10@41kg",
               "rpe": "RPE7.5",
               "note": "strict form"
             },
@@ -1235,7 +1235,7 @@
             },
             {
               "name": "squats",
-              "loading": "4x10@77.5kg",
+              "loading": "4x10@80kg",
               "rpe": "RPE7",
               "note": "3s down / 3s up"
             },
@@ -1253,7 +1253,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x10@42kg",
+              "loading": "3x10@41kg",
               "rpe": "RPE7.5",
               "note": "strict form"
             },
@@ -1349,7 +1349,7 @@
             },
             {
               "name": "squats",
-              "loading": "4x10@80kg",
+              "loading": "4x10@82.5kg",
               "rpe": "RPE7.5",
               "note": "3s down / 3s up"
             },
@@ -1367,7 +1367,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x10@42kg",
+              "loading": "3x10@41kg",
               "rpe": "RPE8",
               "note": "strict form"
             },
@@ -1445,7 +1445,7 @@
             },
             {
               "name": "squats",
-              "loading": "4x10@80kg",
+              "loading": "4x10@82.5kg",
               "rpe": "RPE7.5",
               "note": "3s down / 3s up"
             },
@@ -1463,7 +1463,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x10@42kg",
+              "loading": "3x10@41kg",
               "rpe": "RPE8",
               "note": "strict form"
             },
@@ -1559,7 +1559,7 @@
             },
             {
               "name": "squats",
-              "loading": "4x8@85kg",
+              "loading": "4x8@90kg",
               "rpe": "RPE7.5",
               "note": "3s down / 3s up"
             },
@@ -1577,7 +1577,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x10@43kg",
+              "loading": "3x10@41kg",
               "rpe": "RPE8",
               "note": "strict form"
             },
@@ -1655,7 +1655,7 @@
             },
             {
               "name": "squats",
-              "loading": "4x8@85kg",
+              "loading": "4x8@90kg",
               "rpe": "RPE7.5",
               "note": "3s down / 3s up"
             },
@@ -1673,7 +1673,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x10@43kg",
+              "loading": "3x10@41kg",
               "rpe": "RPE8",
               "note": "strict form"
             },
@@ -1769,7 +1769,7 @@
             },
             {
               "name": "squats",
-              "loading": "4x8@87.5kg",
+              "loading": "4x8@92.5kg",
               "rpe": "RPE8",
               "note": "3s down / 3s up"
             },
@@ -1787,7 +1787,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x8@46kg",
+              "loading": "3x8@45kg",
               "rpe": "RPE8.5",
               "note": "strict form"
             },
@@ -1865,7 +1865,7 @@
             },
             {
               "name": "squats",
-              "loading": "4x8@87.5kg",
+              "loading": "4x8@92.5kg",
               "rpe": "RPE8",
               "note": "3s down / 3s up"
             },
@@ -1883,7 +1883,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x8@46kg",
+              "loading": "3x8@45kg",
               "rpe": "RPE8.5",
               "note": "strict form"
             },
@@ -1979,7 +1979,7 @@
             },
             {
               "name": "squats",
-              "loading": "4x6@95kg",
+              "loading": "4x6@100kg",
               "rpe": "RPE8",
               "note": "3s down / 3s up"
             },
@@ -1997,7 +1997,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x8@46kg",
+              "loading": "3x8@44kg",
               "rpe": "RPE8",
               "note": "strict form"
             },
@@ -2075,7 +2075,7 @@
             },
             {
               "name": "squats",
-              "loading": "4x6@95kg",
+              "loading": "4x6@100kg",
               "rpe": "RPE8",
               "note": "3s down / 3s up"
             },
@@ -2093,7 +2093,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x8@46kg",
+              "loading": "3x8@44kg",
               "rpe": "RPE8",
               "note": "strict form"
             },
@@ -2189,7 +2189,7 @@
             },
             {
               "name": "squats",
-              "loading": "4x6@97.5kg",
+              "loading": "4x6@102.5kg",
               "rpe": "RPE8",
               "note": "3s down / 3s up"
             },
@@ -2207,7 +2207,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x8@46kg",
+              "loading": "3x8@45kg",
               "rpe": "RPE8.5",
               "note": "strict form"
             },
@@ -2285,7 +2285,7 @@
             },
             {
               "name": "squats",
-              "loading": "4x6@97.5kg",
+              "loading": "4x6@102.5kg",
               "rpe": "RPE8",
               "note": "3s down / 3s up"
             },
@@ -2303,7 +2303,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x8@46kg",
+              "loading": "3x8@45kg",
               "rpe": "RPE8.5",
               "note": "strict form"
             },
@@ -2399,7 +2399,7 @@
             },
             {
               "name": "squats",
-              "loading": "3x10@85kg",
+              "loading": "3x10@87.5kg",
               "rpe": "RPE6",
               "note": "3s down / 3s up"
             },
@@ -2417,7 +2417,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "2x10@41kg",
+              "loading": "2x10@40kg",
               "rpe": "RPE6",
               "note": "strict form"
             },
@@ -2495,7 +2495,7 @@
             },
             {
               "name": "squats",
-              "loading": "3x10@85kg",
+              "loading": "3x10@87.5kg",
               "rpe": "RPE6",
               "note": "3s down / 3s up"
             },
@@ -2513,7 +2513,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "2x10@41kg",
+              "loading": "2x10@40kg",
               "rpe": "RPE6",
               "note": "strict form"
             },
@@ -2703,7 +2703,7 @@
       },
       "squats": {
         "scheme": "hsr",
-        "e1rm": 99.4,
+        "e1rm": 103.3,
         "step": 2.5,
         "note": "3s down / 3s up"
       },
@@ -2715,7 +2715,7 @@
       },
       "seated machine rows": {
         "scheme": "acc",
-        "e1rm": 57.6,
+        "e1rm": 56,
         "step": 1,
         "note": "strict form"
       },
