@@ -986,7 +986,7 @@
             },
             {
               "name": "flat dumbbell press",
-              "loading": "2x10@34kg",
+              "loading": "2x10@36kg",
               "rpe": "RPE6",
               "note": ""
             },
@@ -1406,7 +1406,7 @@
             },
             {
               "name": "flat dumbbell press",
-              "loading": "3x10@36kg",
+              "loading": "3x10@38kg",
               "rpe": "RPE8",
               "note": ""
             },
@@ -1616,7 +1616,7 @@
             },
             {
               "name": "flat dumbbell press",
-              "loading": "3x10@36kg",
+              "loading": "3x10@38kg",
               "rpe": "RPE8",
               "note": ""
             },
@@ -2036,7 +2036,7 @@
             },
             {
               "name": "flat dumbbell press",
-              "loading": "3x8@38kg",
+              "loading": "3x8@40kg",
               "rpe": "RPE8",
               "note": ""
             },
@@ -2733,7 +2733,7 @@
       },
       "flat dumbbell press": {
         "scheme": "acc",
-        "e1rm": 49.2,
+        "e1rm": 50.5,
         "step": 2,
         "note": ""
       },
