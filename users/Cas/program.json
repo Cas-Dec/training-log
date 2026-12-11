@@ -947,7 +947,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "2x10@39kg",
+              "loading": "2x10@41kg",
               "rpe": "RPE6",
               "note": "strict form"
             },
@@ -1031,7 +1031,7 @@
             },
             {
               "name": "lat pull downs",
-              "loading": "2x8@100kg",
+              "loading": "2x8@95kg",
               "rpe": "RPE6",
               "note": ""
             },
@@ -1043,7 +1043,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "2x10@39kg",
+              "loading": "2x10@41kg",
               "rpe": "RPE6",
               "note": "strict form"
             },
@@ -1157,7 +1157,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x10@41kg",
+              "loading": "3x10@43kg",
               "rpe": "RPE7.5",
               "note": "strict form"
             },
@@ -1241,7 +1241,7 @@
             },
             {
               "name": "lat pull downs",
-              "loading": "4x8@105kg",
+              "loading": "4x8@100kg",
               "rpe": "RPE7.5",
               "note": ""
             },
@@ -1253,7 +1253,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x10@41kg",
+              "loading": "3x10@43kg",
               "rpe": "RPE7.5",
               "note": "strict form"
             },
@@ -1367,7 +1367,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x10@41kg",
+              "loading": "3x10@43kg",
               "rpe": "RPE8",
               "note": "strict form"
             },
@@ -1451,7 +1451,7 @@
             },
             {
               "name": "lat pull downs",
-              "loading": "4x6@112.5kg",
+              "loading": "4x6@107.5kg",
               "rpe": "RPE8",
               "note": ""
             },
@@ -1463,7 +1463,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x10@41kg",
+              "loading": "3x10@43kg",
               "rpe": "RPE8",
               "note": "strict form"
             },
@@ -1577,7 +1577,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x10@41kg",
+              "loading": "3x10@44kg",
               "rpe": "RPE8",
               "note": "strict form"
             },
@@ -1661,7 +1661,7 @@
             },
             {
               "name": "lat pull downs",
-              "loading": "4x6@115kg",
+              "loading": "4x6@110kg",
               "rpe": "RPE8",
               "note": ""
             },
@@ -1673,7 +1673,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x10@41kg",
+              "loading": "3x10@44kg",
               "rpe": "RPE8",
               "note": "strict form"
             },
@@ -1787,7 +1787,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x8@45kg",
+              "loading": "3x8@47kg",
               "rpe": "RPE8.5",
               "note": "strict form"
             },
@@ -1871,7 +1871,7 @@
             },
             {
               "name": "lat pull downs",
-              "loading": "4x5@120kg",
+              "loading": "4x5@115kg",
               "rpe": "RPE8.5",
               "note": ""
             },
@@ -1883,7 +1883,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x8@45kg",
+              "loading": "3x8@47kg",
               "rpe": "RPE8.5",
               "note": "strict form"
             },
@@ -1997,7 +1997,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x8@44kg",
+              "loading": "3x8@47kg",
               "rpe": "RPE8",
               "note": "strict form"
             },
@@ -2081,7 +2081,7 @@
             },
             {
               "name": "lat pull downs",
-              "loading": "4x5@122.5kg",
+              "loading": "4x5@117.5kg",
               "rpe": "RPE8.5",
               "note": ""
             },
@@ -2093,7 +2093,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x8@44kg",
+              "loading": "3x8@47kg",
               "rpe": "RPE8",
               "note": "strict form"
             },
@@ -2207,7 +2207,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x8@45kg",
+              "loading": "3x8@47kg",
               "rpe": "RPE8.5",
               "note": "strict form"
             },
@@ -2291,7 +2291,7 @@
             },
             {
               "name": "lat pull downs",
-              "loading": "3x4@127.5kg",
+              "loading": "3x4@122.5kg",
               "rpe": "RPE9",
               "note": ""
             },
@@ -2303,7 +2303,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "3x8@45kg",
+              "loading": "3x8@47kg",
               "rpe": "RPE8.5",
               "note": "strict form"
             },
@@ -2417,7 +2417,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "2x10@40kg",
+              "loading": "2x10@42kg",
               "rpe": "RPE6",
               "note": "strict form"
             },
@@ -2501,7 +2501,7 @@
             },
             {
               "name": "lat pull downs",
-              "loading": "2x6@115kg",
+              "loading": "2x6@110kg",
               "rpe": "RPE6",
               "note": ""
             },
@@ -2513,7 +2513,7 @@
             },
             {
               "name": "seated machine rows",
-              "loading": "2x10@40kg",
+              "loading": "2x10@42kg",
               "rpe": "RPE6",
               "note": "strict form"
             },
@@ -2715,7 +2715,7 @@
       },
       "seated machine rows": {
         "scheme": "acc",
-        "e1rm": 56,
+        "e1rm": 58.9,
         "step": 1,
         "note": "strict form"
       },
@@ -2745,7 +2745,7 @@
       },
       "lat pull downs": {
         "scheme": "main",
-        "e1rm": 132.6,
+        "e1rm": 126.8,
         "step": 2.5,
         "note": ""
       },
