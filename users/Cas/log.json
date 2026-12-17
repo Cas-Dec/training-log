@@ -1,5 +1,60 @@
 [
   {
+    "id": 1797508547867,
+    "user": "Cas",
+    "date": "2026-12-15",
+    "type": "Pull",
+    "exercises": [
+      {
+        "name": "spanish squat",
+        "loading": "3x45s@0kg",
+        "rpe": "RPE6"
+      },
+      {
+        "name": "tibialis band curls",
+        "loading": "3x25@0kg",
+        "rpe": "RPE5"
+      },
+      {
+        "name": "squats",
+        "loading": "3x12@75kg",
+        "rpe": "RPE6"
+      },
+      {
+        "name": "pull-ups",
+        "loading": "2x8@5kg",
+        "rpe": "RPE7"
+      },
+      {
+        "name": "farmer carries",
+        "loading": "2x30s@30kg",
+        "rpe": "RPE6"
+      },
+      {
+        "name": "seated machine rows",
+        "loading": "2x10@40kg",
+        "rpe": "RPE6"
+      },
+      {
+        "name": "bicep curls",
+        "loading": "2x10@18kg",
+        "rpe": "RPE7.5"
+      }
+    ],
+    "energy": "",
+    "sleep": "",
+    "recovery": "",
+    "kps": {
+      "morning": null,
+      "post": null
+    },
+    "notes": "",
+    "program": {
+      "id": 1792769196387,
+      "slot": "w5s2"
+    }
+  },
+  {
     "id": 1797252355922,
     "user": "Cas",
     "date": "2026-12-14",
